@@ -1,0 +1,2093 @@
+[
+ {
+  "states": [],
+  "minGPA": null,
+  "needBased": true,
+  "recurring": true,
+  "opens": "2026-09-23",
+  "deadline": "2028-06-30",
+  "requiresLetter": false,
+  "eligibilityNotes": "Opens the door to federal grants (like the Pell Grant), work-study, and most state grants. Your state's deadline is much earlier than the federal one; see your state below. Students without a Social Security number can't use the FAFSA; see your state's own application and TheDream.US.",
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "fafsa-2027-28",
+  "name": "FAFSA (Free Application for Federal Student Aid) 2027-28",
+  "sponsor": "U.S. Department of Education",
+  "url": "https://studentaid.gov/h/apply-for-aid/fafsa",
+  "steps": [
+   "Each person who must sign (the student, and a parent if asked) makes their own StudentAid.gov account. A new account's identity check can take up to 3 days, so start early.",
+   "Have ready: 2025 tax returns, records of child support received, and current balances of cash, savings and checking accounts.",
+   "Fill out the FAFSA at StudentAid.gov. The student's part usually takes 12 minutes or less.",
+   "Send it before your state's deadline (listed below for your state). Some states give grants only until the money runs out.",
+   "Help: 1-800-433-3243, or StudentAid.gov for help in other languages."
+  ]
+ },
+ {
+  "states": [
+   "AL"
+  ],
+  "minGPA": null,
+  "needBased": true,
+  "recurring": true,
+  "opens": "2026-09-23",
+  "deadline": null,
+  "requiresLetter": false,
+  "eligibilityNotes": "Contact your college's financial aid office for the deadline. Always confirm with your state agency or college.",
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "state-aid-al-2027-28",
+  "name": "State grants and aid 2027-28 (uses the FAFSA)",
+  "sponsor": "Your state (AL)",
+  "url": "https://studentaid.gov/apply-for-aid/fafsa/fafsa-deadlines",
+  "steps": [
+   "Fill out the FAFSA (see FAFSA above) before this deadline.",
+   "Check your state's own website for any extra form it asks for."
+  ]
+ },
+ {
+  "states": [
+   "AK"
+  ],
+  "minGPA": null,
+  "needBased": true,
+  "recurring": true,
+  "opens": "2026-09-23",
+  "deadline": null,
+  "requiresLetter": false,
+  "eligibilityNotes": "Alaska Education Grant: as soon as possible after Oct. 1, 2026, while money lasts. Alaska Performance Scholarship: priority date June 30, 2027. Always confirm with your state agency or college.",
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "state-aid-ak-2027-28",
+  "name": "State grants and aid 2027-28 (uses the FAFSA)",
+  "sponsor": "Your state (AK)",
+  "url": "https://studentaid.gov/apply-for-aid/fafsa/fafsa-deadlines",
+  "steps": [
+   "Fill out the FAFSA (see FAFSA above) before this deadline.",
+   "Check your state's own website for any extra form it asks for."
+  ]
+ },
+ {
+  "states": [
+   "AZ"
+  ],
+  "minGPA": null,
+  "needBased": true,
+  "recurring": true,
+  "opens": "2026-09-23",
+  "deadline": "2027-04-01",
+  "requiresLetter": false,
+  "eligibilityNotes": "Arizona Promise Program: April 1, 2027. Always confirm with your state agency or college.",
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "state-aid-az-2027-28",
+  "name": "State grants and aid 2027-28 (uses the FAFSA)",
+  "sponsor": "Your state (AZ)",
+  "url": "https://studentaid.gov/apply-for-aid/fafsa/fafsa-deadlines",
+  "steps": [
+   "Fill out the FAFSA (see FAFSA above) before this deadline.",
+   "Check your state's own website for any extra form it asks for."
+  ]
+ },
+ {
+  "states": [
+   "AR"
+  ],
+  "minGPA": null,
+  "needBased": true,
+  "recurring": true,
+  "opens": "2026-09-23",
+  "deadline": "2027-03-01",
+  "requiresLetter": false,
+  "eligibilityNotes": "Governor's Scholars (Distinguished): March 1, 2027. Academic Challenge and other Governor's Scholars: July 1, 2027. Arkansas Future Grant: July 1, 2027 for fall, Jan. 10, 2028 for spring. Always confirm with your state agency or college.",
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "state-aid-ar-2027-28",
+  "name": "State grants and aid 2027-28 (uses the FAFSA)",
+  "sponsor": "Your state (AR)",
+  "url": "https://studentaid.gov/apply-for-aid/fafsa/fafsa-deadlines",
+  "steps": [
+   "Fill out the FAFSA (see FAFSA above) before this deadline.",
+   "Check your state's own website for any extra form it asks for."
+  ]
+ },
+ {
+  "states": [
+   "CA"
+  ],
+  "minGPA": null,
+  "needBased": true,
+  "recurring": true,
+  "opens": "2026-09-23",
+  "deadline": "2027-03-02",
+  "requiresLetter": false,
+  "eligibilityNotes": "Most California state aid, including Cal Grant GPA verification: March 2, 2027 (postmarked). More community college Cal Grants: Sept. 2, 2027. Always confirm with your state agency or college.",
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "state-aid-ca-2027-28",
+  "name": "State grants and aid 2027-28 (uses the FAFSA)",
+  "sponsor": "Your state (CA)",
+  "url": "https://studentaid.gov/apply-for-aid/fafsa/fafsa-deadlines",
+  "steps": [
+   "Fill out the FAFSA (see FAFSA above) before this deadline.",
+   "Check your state's own website for any extra form it asks for."
+  ]
+ },
+ {
+  "states": [
+   "CO"
+  ],
+  "minGPA": null,
+  "needBased": true,
+  "recurring": true,
+  "opens": "2026-09-23",
+  "deadline": null,
+  "requiresLetter": false,
+  "eligibilityNotes": "Contact your college's financial aid office for the deadline. Always confirm with your state agency or college.",
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "state-aid-co-2027-28",
+  "name": "State grants and aid 2027-28 (uses the FAFSA)",
+  "sponsor": "Your state (CO)",
+  "url": "https://studentaid.gov/apply-for-aid/fafsa/fafsa-deadlines",
+  "steps": [
+   "Fill out the FAFSA (see FAFSA above) before this deadline.",
+   "Check your state's own website for any extra form it asks for."
+  ]
+ },
+ {
+  "states": [
+   "CT"
+  ],
+  "minGPA": null,
+  "needBased": true,
+  "recurring": true,
+  "opens": "2026-09-23",
+  "deadline": "2027-02-15",
+  "requiresLetter": false,
+  "eligibilityNotes": "Priority date: Feb. 15, 2027. Always confirm with your state agency or college.",
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "state-aid-ct-2027-28",
+  "name": "State grants and aid 2027-28 (uses the FAFSA)",
+  "sponsor": "Your state (CT)",
+  "url": "https://studentaid.gov/apply-for-aid/fafsa/fafsa-deadlines",
+  "steps": [
+   "Fill out the FAFSA (see FAFSA above) before this deadline.",
+   "Check your state's own website for any extra form it asks for."
+  ]
+ },
+ {
+  "states": [
+   "DE"
+  ],
+  "minGPA": null,
+  "needBased": true,
+  "recurring": true,
+  "opens": "2026-09-23",
+  "deadline": "2027-05-15",
+  "requiresLetter": false,
+  "eligibilityNotes": "May 15, 2027 by midnight Central time. Always confirm with your state agency or college.",
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "state-aid-de-2027-28",
+  "name": "State grants and aid 2027-28 (uses the FAFSA)",
+  "sponsor": "Your state (DE)",
+  "url": "https://studentaid.gov/apply-for-aid/fafsa/fafsa-deadlines",
+  "steps": [
+   "Fill out the FAFSA (see FAFSA above) before this deadline.",
+   "Check your state's own website for any extra form it asks for."
+  ]
+ },
+ {
+  "states": [
+   "DC"
+  ],
+  "minGPA": null,
+  "needBased": true,
+  "recurring": true,
+  "opens": "2026-09-23",
+  "deadline": "2027-06-25",
+  "requiresLetter": false,
+  "eligibilityNotes": "Priority date: June 25, 2027. DC Tuition Assistance Grant documents due July 1, 2027. Always confirm with your state agency or college.",
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "state-aid-dc-2027-28",
+  "name": "State grants and aid 2027-28 (uses the FAFSA)",
+  "sponsor": "Your state (DC)",
+  "url": "https://studentaid.gov/apply-for-aid/fafsa/fafsa-deadlines",
+  "steps": [
+   "Fill out the FAFSA (see FAFSA above) before this deadline.",
+   "Check your state's own website for any extra form it asks for."
+  ]
+ },
+ {
+  "states": [
+   "FL"
+  ],
+  "minGPA": null,
+  "needBased": true,
+  "recurring": true,
+  "opens": "2026-09-23",
+  "deadline": "2027-05-15",
+  "requiresLetter": false,
+  "eligibilityNotes": "May 15, 2027 (date processed). Always confirm with your state agency or college.",
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "state-aid-fl-2027-28",
+  "name": "State grants and aid 2027-28 (uses the FAFSA)",
+  "sponsor": "Your state (FL)",
+  "url": "https://studentaid.gov/apply-for-aid/fafsa/fafsa-deadlines",
+  "steps": [
+   "Fill out the FAFSA (see FAFSA above) before this deadline.",
+   "Check your state's own website for any extra form it asks for."
+  ]
+ },
+ {
+  "states": [
+   "GA"
+  ],
+  "minGPA": null,
+  "needBased": true,
+  "recurring": true,
+  "opens": "2026-09-23",
+  "deadline": null,
+  "requiresLetter": false,
+  "eligibilityNotes": "As soon as possible after Oct. 1, 2026. Always confirm with your state agency or college.",
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "state-aid-ga-2027-28",
+  "name": "State grants and aid 2027-28 (uses the FAFSA)",
+  "sponsor": "Your state (GA)",
+  "url": "https://studentaid.gov/apply-for-aid/fafsa/fafsa-deadlines",
+  "steps": [
+   "Fill out the FAFSA (see FAFSA above) before this deadline.",
+   "Check your state's own website for any extra form it asks for."
+  ]
+ },
+ {
+  "states": [
+   "HI"
+  ],
+  "minGPA": null,
+  "needBased": true,
+  "recurring": true,
+  "opens": "2026-09-23",
+  "deadline": null,
+  "requiresLetter": false,
+  "eligibilityNotes": "Contact your college's financial aid office for the deadline. Always confirm with your state agency or college.",
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "state-aid-hi-2027-28",
+  "name": "State grants and aid 2027-28 (uses the FAFSA)",
+  "sponsor": "Your state (HI)",
+  "url": "https://studentaid.gov/apply-for-aid/fafsa/fafsa-deadlines",
+  "steps": [
+   "Fill out the FAFSA (see FAFSA above) before this deadline.",
+   "Check your state's own website for any extra form it asks for."
+  ]
+ },
+ {
+  "states": [
+   "ID"
+  ],
+  "minGPA": null,
+  "needBased": true,
+  "recurring": true,
+  "opens": "2026-09-23",
+  "deadline": "2027-03-01",
+  "requiresLetter": false,
+  "eligibilityNotes": "Idaho Opportunity Scholarship: March 1, 2027. Always confirm with your state agency or college.",
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "state-aid-id-2027-28",
+  "name": "State grants and aid 2027-28 (uses the FAFSA)",
+  "sponsor": "Your state (ID)",
+  "url": "https://studentaid.gov/apply-for-aid/fafsa/fafsa-deadlines",
+  "steps": [
+   "Fill out the FAFSA (see FAFSA above) before this deadline.",
+   "Check your state's own website for any extra form it asks for."
+  ]
+ },
+ {
+  "states": [
+   "IL"
+  ],
+  "minGPA": null,
+  "needBased": true,
+  "recurring": true,
+  "opens": "2026-09-23",
+  "deadline": null,
+  "requiresLetter": false,
+  "eligibilityNotes": "As soon as possible after Oct. 1, 2026. Aid is given until the money runs out. Always confirm with your state agency or college.",
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "state-aid-il-2027-28",
+  "name": "State grants and aid 2027-28 (uses the FAFSA)",
+  "sponsor": "Your state (IL)",
+  "url": "https://studentaid.gov/apply-for-aid/fafsa/fafsa-deadlines",
+  "steps": [
+   "Fill out the FAFSA (see FAFSA above) before this deadline.",
+   "Check your state's own website for any extra form it asks for."
+  ]
+ },
+ {
+  "states": [
+   "IN"
+  ],
+  "minGPA": null,
+  "needBased": true,
+  "recurring": true,
+  "opens": "2026-09-23",
+  "deadline": "2027-04-15",
+  "requiresLetter": false,
+  "eligibilityNotes": "April 15, 2027. Always confirm with your state agency or college.",
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "state-aid-in-2027-28",
+  "name": "State grants and aid 2027-28 (uses the FAFSA)",
+  "sponsor": "Your state (IN)",
+  "url": "https://studentaid.gov/apply-for-aid/fafsa/fafsa-deadlines",
+  "steps": [
+   "Fill out the FAFSA (see FAFSA above) before this deadline.",
+   "Check your state's own website for any extra form it asks for."
+  ]
+ },
+ {
+  "states": [
+   "IA"
+  ],
+  "minGPA": null,
+  "needBased": true,
+  "recurring": true,
+  "opens": "2026-09-23",
+  "deadline": "2027-07-01",
+  "requiresLetter": false,
+  "eligibilityNotes": "July 1, 2027. Some programs have earlier priority dates. Always confirm with your state agency or college.",
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "state-aid-ia-2027-28",
+  "name": "State grants and aid 2027-28 (uses the FAFSA)",
+  "sponsor": "Your state (IA)",
+  "url": "https://studentaid.gov/apply-for-aid/fafsa/fafsa-deadlines",
+  "steps": [
+   "Fill out the FAFSA (see FAFSA above) before this deadline.",
+   "Check your state's own website for any extra form it asks for."
+  ]
+ },
+ {
+  "states": [
+   "KS"
+  ],
+  "minGPA": null,
+  "needBased": true,
+  "recurring": true,
+  "opens": "2026-09-23",
+  "deadline": "2027-04-01",
+  "requiresLetter": false,
+  "eligibilityNotes": "April 1, 2027. Always confirm with your state agency or college.",
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "state-aid-ks-2027-28",
+  "name": "State grants and aid 2027-28 (uses the FAFSA)",
+  "sponsor": "Your state (KS)",
+  "url": "https://studentaid.gov/apply-for-aid/fafsa/fafsa-deadlines",
+  "steps": [
+   "Fill out the FAFSA (see FAFSA above) before this deadline.",
+   "Check your state's own website for any extra form it asks for."
+  ]
+ },
+ {
+  "states": [
+   "KY"
+  ],
+  "minGPA": null,
+  "needBased": true,
+  "recurring": true,
+  "opens": "2026-09-23",
+  "deadline": null,
+  "requiresLetter": false,
+  "eligibilityNotes": "As soon as possible after Oct. 1, 2026. Aid is given until the money runs out. Always confirm with your state agency or college.",
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "state-aid-ky-2027-28",
+  "name": "State grants and aid 2027-28 (uses the FAFSA)",
+  "sponsor": "Your state (KY)",
+  "url": "https://studentaid.gov/apply-for-aid/fafsa/fafsa-deadlines",
+  "steps": [
+   "Fill out the FAFSA (see FAFSA above) before this deadline.",
+   "Check your state's own website for any extra form it asks for."
+  ]
+ },
+ {
+  "states": [
+   "LA"
+  ],
+  "minGPA": null,
+  "needBased": true,
+  "recurring": true,
+  "opens": "2026-09-23",
+  "deadline": "2027-02-01",
+  "requiresLetter": false,
+  "eligibilityNotes": "Recommended: Feb. 1, 2027. Final deadline: June 30, 2028. Always confirm with your state agency or college.",
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "state-aid-la-2027-28",
+  "name": "State grants and aid 2027-28 (uses the FAFSA)",
+  "sponsor": "Your state (LA)",
+  "url": "https://studentaid.gov/apply-for-aid/fafsa/fafsa-deadlines",
+  "steps": [
+   "Fill out the FAFSA (see FAFSA above) before this deadline.",
+   "Check your state's own website for any extra form it asks for."
+  ]
+ },
+ {
+  "states": [
+   "ME"
+  ],
+  "minGPA": null,
+  "needBased": true,
+  "recurring": true,
+  "opens": "2026-09-23",
+  "deadline": "2027-05-01",
+  "requiresLetter": false,
+  "eligibilityNotes": "May 1, 2027 (date received). Always confirm with your state agency or college.",
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "state-aid-me-2027-28",
+  "name": "State grants and aid 2027-28 (uses the FAFSA)",
+  "sponsor": "Your state (ME)",
+  "url": "https://studentaid.gov/apply-for-aid/fafsa/fafsa-deadlines",
+  "steps": [
+   "Fill out the FAFSA (see FAFSA above) before this deadline.",
+   "Check your state's own website for any extra form it asks for."
+  ]
+ },
+ {
+  "states": [
+   "MD"
+  ],
+  "minGPA": null,
+  "needBased": true,
+  "recurring": true,
+  "opens": "2026-09-23",
+  "deadline": "2027-03-01",
+  "requiresLetter": false,
+  "eligibilityNotes": "Rawlings awards: March 1, 2027 (date received). Always confirm with your state agency or college.",
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "state-aid-md-2027-28",
+  "name": "State grants and aid 2027-28 (uses the FAFSA)",
+  "sponsor": "Your state (MD)",
+  "url": "https://studentaid.gov/apply-for-aid/fafsa/fafsa-deadlines",
+  "steps": [
+   "Fill out the FAFSA (see FAFSA above) before this deadline.",
+   "Check your state's own website for any extra form it asks for."
+  ]
+ },
+ {
+  "states": [
+   "MA"
+  ],
+  "minGPA": null,
+  "needBased": true,
+  "recurring": true,
+  "opens": "2026-09-23",
+  "deadline": "2027-05-01",
+  "requiresLetter": false,
+  "eligibilityNotes": "Priority date: May 1, 2027. Always confirm with your state agency or college.",
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "state-aid-ma-2027-28",
+  "name": "State grants and aid 2027-28 (uses the FAFSA)",
+  "sponsor": "Your state (MA)",
+  "url": "https://studentaid.gov/apply-for-aid/fafsa/fafsa-deadlines",
+  "steps": [
+   "Fill out the FAFSA (see FAFSA above) before this deadline.",
+   "Check your state's own website for any extra form it asks for."
+  ]
+ },
+ {
+  "states": [
+   "MI"
+  ],
+  "minGPA": null,
+  "needBased": true,
+  "recurring": true,
+  "opens": "2026-09-23",
+  "deadline": "2027-07-01",
+  "requiresLetter": false,
+  "eligibilityNotes": "Priority date: July 1, 2027. Always confirm with your state agency or college.",
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "state-aid-mi-2027-28",
+  "name": "State grants and aid 2027-28 (uses the FAFSA)",
+  "sponsor": "Your state (MI)",
+  "url": "https://studentaid.gov/apply-for-aid/fafsa/fafsa-deadlines",
+  "steps": [
+   "Fill out the FAFSA (see FAFSA above) before this deadline.",
+   "Check your state's own website for any extra form it asks for."
+  ]
+ },
+ {
+  "states": [
+   "MN"
+  ],
+  "minGPA": null,
+  "needBased": true,
+  "recurring": true,
+  "opens": "2026-09-23",
+  "deadline": null,
+  "requiresLetter": false,
+  "eligibilityNotes": "Minnesota State Grant: by the 30th day of the college term. North Star Promise: as soon as possible. Always confirm with your state agency or college.",
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "state-aid-mn-2027-28",
+  "name": "State grants and aid 2027-28 (uses the FAFSA)",
+  "sponsor": "Your state (MN)",
+  "url": "https://studentaid.gov/apply-for-aid/fafsa/fafsa-deadlines",
+  "steps": [
+   "Fill out the FAFSA (see FAFSA above) before this deadline.",
+   "Check your state's own website for any extra form it asks for."
+  ]
+ },
+ {
+  "states": [
+   "MS"
+  ],
+  "minGPA": null,
+  "needBased": true,
+  "recurring": true,
+  "opens": "2026-09-23",
+  "deadline": "2027-04-30",
+  "requiresLetter": false,
+  "eligibilityNotes": "HELP Grant: April 30, 2027. MTAG and MESG: Oct. 15, 2027. Always confirm with your state agency or college.",
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "state-aid-ms-2027-28",
+  "name": "State grants and aid 2027-28 (uses the FAFSA)",
+  "sponsor": "Your state (MS)",
+  "url": "https://studentaid.gov/apply-for-aid/fafsa/fafsa-deadlines",
+  "steps": [
+   "Fill out the FAFSA (see FAFSA above) before this deadline.",
+   "Check your state's own website for any extra form it asks for."
+  ]
+ },
+ {
+  "states": [
+   "MO"
+  ],
+  "minGPA": null,
+  "needBased": true,
+  "recurring": true,
+  "opens": "2026-09-23",
+  "deadline": "2027-02-01",
+  "requiresLetter": false,
+  "eligibilityNotes": "Priority date: Feb. 1, 2027. Accepted through April 1, 2027. Always confirm with your state agency or college.",
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "state-aid-mo-2027-28",
+  "name": "State grants and aid 2027-28 (uses the FAFSA)",
+  "sponsor": "Your state (MO)",
+  "url": "https://studentaid.gov/apply-for-aid/fafsa/fafsa-deadlines",
+  "steps": [
+   "Fill out the FAFSA (see FAFSA above) before this deadline.",
+   "Check your state's own website for any extra form it asks for."
+  ]
+ },
+ {
+  "states": [
+   "MT"
+  ],
+  "minGPA": null,
+  "needBased": true,
+  "recurring": true,
+  "opens": "2026-09-23",
+  "deadline": null,
+  "requiresLetter": false,
+  "eligibilityNotes": "As soon as possible after Oct. 1, 2026. Always confirm with your state agency or college.",
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "state-aid-mt-2027-28",
+  "name": "State grants and aid 2027-28 (uses the FAFSA)",
+  "sponsor": "Your state (MT)",
+  "url": "https://studentaid.gov/apply-for-aid/fafsa/fafsa-deadlines",
+  "steps": [
+   "Fill out the FAFSA (see FAFSA above) before this deadline.",
+   "Check your state's own website for any extra form it asks for."
+  ]
+ },
+ {
+  "states": [
+   "NE"
+  ],
+  "minGPA": null,
+  "needBased": true,
+  "recurring": true,
+  "opens": "2026-09-23",
+  "deadline": null,
+  "requiresLetter": false,
+  "eligibilityNotes": "Contact your college's financial aid office for the deadline. Always confirm with your state agency or college.",
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "state-aid-ne-2027-28",
+  "name": "State grants and aid 2027-28 (uses the FAFSA)",
+  "sponsor": "Your state (NE)",
+  "url": "https://studentaid.gov/apply-for-aid/fafsa/fafsa-deadlines",
+  "steps": [
+   "Fill out the FAFSA (see FAFSA above) before this deadline.",
+   "Check your state's own website for any extra form it asks for."
+  ]
+ },
+ {
+  "states": [
+   "NV"
+  ],
+  "minGPA": null,
+  "needBased": true,
+  "recurring": true,
+  "opens": "2026-09-23",
+  "deadline": "2027-04-01",
+  "requiresLetter": false,
+  "eligibilityNotes": "Nevada Promise Scholarship: April 1, 2027. Silver State Opportunity Grant: as soon as possible. Always confirm with your state agency or college.",
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "state-aid-nv-2027-28",
+  "name": "State grants and aid 2027-28 (uses the FAFSA)",
+  "sponsor": "Your state (NV)",
+  "url": "https://studentaid.gov/apply-for-aid/fafsa/fafsa-deadlines",
+  "steps": [
+   "Fill out the FAFSA (see FAFSA above) before this deadline.",
+   "Check your state's own website for any extra form it asks for."
+  ]
+ },
+ {
+  "states": [
+   "NH"
+  ],
+  "minGPA": null,
+  "needBased": true,
+  "recurring": true,
+  "opens": "2026-09-23",
+  "deadline": null,
+  "requiresLetter": false,
+  "eligibilityNotes": "Contact your college's financial aid office for the deadline. Always confirm with your state agency or college.",
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "state-aid-nh-2027-28",
+  "name": "State grants and aid 2027-28 (uses the FAFSA)",
+  "sponsor": "Your state (NH)",
+  "url": "https://studentaid.gov/apply-for-aid/fafsa/fafsa-deadlines",
+  "steps": [
+   "Fill out the FAFSA (see FAFSA above) before this deadline.",
+   "Check your state's own website for any extra form it asks for."
+  ]
+ },
+ {
+  "states": [
+   "NJ"
+  ],
+  "minGPA": null,
+  "needBased": true,
+  "recurring": true,
+  "opens": "2026-09-23",
+  "deadline": "2027-09-15",
+  "requiresLetter": false,
+  "eligibilityNotes": "Fall and spring: Sept. 15, 2027 (spring only: Feb. 15, 2028). Students who got TAG in 2026-27: April 15, 2027. Always confirm with your state agency or college.",
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "state-aid-nj-2027-28",
+  "name": "State grants and aid 2027-28 (uses the FAFSA)",
+  "sponsor": "Your state (NJ)",
+  "url": "https://studentaid.gov/apply-for-aid/fafsa/fafsa-deadlines",
+  "steps": [
+   "Fill out the FAFSA (see FAFSA above) before this deadline.",
+   "Check your state's own website for any extra form it asks for."
+  ]
+ },
+ {
+  "states": [
+   "NM"
+  ],
+  "minGPA": null,
+  "needBased": true,
+  "recurring": true,
+  "opens": "2026-09-23",
+  "deadline": null,
+  "requiresLetter": false,
+  "eligibilityNotes": "Priority dates vary by college. Contact your college's financial aid office. Always confirm with your state agency or college.",
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "state-aid-nm-2027-28",
+  "name": "State grants and aid 2027-28 (uses the FAFSA)",
+  "sponsor": "Your state (NM)",
+  "url": "https://studentaid.gov/apply-for-aid/fafsa/fafsa-deadlines",
+  "steps": [
+   "Fill out the FAFSA (see FAFSA above) before this deadline.",
+   "Check your state's own website for any extra form it asks for."
+  ]
+ },
+ {
+  "states": [
+   "NY"
+  ],
+  "minGPA": null,
+  "needBased": true,
+  "recurring": true,
+  "opens": "2026-09-23",
+  "deadline": "2028-06-30",
+  "requiresLetter": false,
+  "eligibilityNotes": "June 30, 2028. Always confirm with your state agency or college.",
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "state-aid-ny-2027-28",
+  "name": "State grants and aid 2027-28 (uses the FAFSA)",
+  "sponsor": "Your state (NY)",
+  "url": "https://studentaid.gov/apply-for-aid/fafsa/fafsa-deadlines",
+  "steps": [
+   "Fill out the FAFSA (see FAFSA above) before this deadline.",
+   "Check your state's own website for any extra form it asks for."
+  ]
+ },
+ {
+  "states": [
+   "NC"
+  ],
+  "minGPA": null,
+  "needBased": true,
+  "recurring": true,
+  "opens": "2026-09-23",
+  "deadline": "2027-06-01",
+  "requiresLetter": false,
+  "eligibilityNotes": "UNC System and community colleges: June 1, 2027. Private colleges: as soon as possible. Always confirm with your state agency or college.",
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "state-aid-nc-2027-28",
+  "name": "State grants and aid 2027-28 (uses the FAFSA)",
+  "sponsor": "Your state (NC)",
+  "url": "https://studentaid.gov/apply-for-aid/fafsa/fafsa-deadlines",
+  "steps": [
+   "Fill out the FAFSA (see FAFSA above) before this deadline.",
+   "Check your state's own website for any extra form it asks for."
+  ]
+ },
+ {
+  "states": [
+   "ND"
+  ],
+  "minGPA": null,
+  "needBased": true,
+  "recurring": true,
+  "opens": "2026-09-23",
+  "deadline": null,
+  "requiresLetter": false,
+  "eligibilityNotes": "As soon as possible after Oct. 1, 2026. Aid is given until the money runs out. Always confirm with your state agency or college.",
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "state-aid-nd-2027-28",
+  "name": "State grants and aid 2027-28 (uses the FAFSA)",
+  "sponsor": "Your state (ND)",
+  "url": "https://studentaid.gov/apply-for-aid/fafsa/fafsa-deadlines",
+  "steps": [
+   "Fill out the FAFSA (see FAFSA above) before this deadline.",
+   "Check your state's own website for any extra form it asks for."
+  ]
+ },
+ {
+  "states": [
+   "OH"
+  ],
+  "minGPA": null,
+  "needBased": true,
+  "recurring": true,
+  "opens": "2026-09-23",
+  "deadline": "2027-10-01",
+  "requiresLetter": false,
+  "eligibilityNotes": "Oct. 1, 2027. Always confirm with your state agency or college.",
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "state-aid-oh-2027-28",
+  "name": "State grants and aid 2027-28 (uses the FAFSA)",
+  "sponsor": "Your state (OH)",
+  "url": "https://studentaid.gov/apply-for-aid/fafsa/fafsa-deadlines",
+  "steps": [
+   "Fill out the FAFSA (see FAFSA above) before this deadline.",
+   "Check your state's own website for any extra form it asks for."
+  ]
+ },
+ {
+  "states": [
+   "OK"
+  ],
+  "minGPA": null,
+  "needBased": true,
+  "recurring": true,
+  "opens": "2026-09-23",
+  "deadline": null,
+  "requiresLetter": false,
+  "eligibilityNotes": "Contact your college's financial aid office for the deadline. Always confirm with your state agency or college.",
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "state-aid-ok-2027-28",
+  "name": "State grants and aid 2027-28 (uses the FAFSA)",
+  "sponsor": "Your state (OK)",
+  "url": "https://studentaid.gov/apply-for-aid/fafsa/fafsa-deadlines",
+  "steps": [
+   "Fill out the FAFSA (see FAFSA above) before this deadline.",
+   "Check your state's own website for any extra form it asks for."
+  ]
+ },
+ {
+  "states": [
+   "OR"
+  ],
+  "minGPA": null,
+  "needBased": true,
+  "recurring": true,
+  "opens": "2026-09-23",
+  "deadline": "2027-03-01",
+  "requiresLetter": false,
+  "eligibilityNotes": "OSAC private scholarships: March 1, 2027. Oregon state grant: as soon as possible. Always confirm with your state agency or college.",
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "state-aid-or-2027-28",
+  "name": "State grants and aid 2027-28 (uses the FAFSA)",
+  "sponsor": "Your state (OR)",
+  "url": "https://studentaid.gov/apply-for-aid/fafsa/fafsa-deadlines",
+  "steps": [
+   "Fill out the FAFSA (see FAFSA above) before this deadline.",
+   "Check your state's own website for any extra form it asks for."
+  ]
+ },
+ {
+  "states": [
+   "PA"
+  ],
+  "minGPA": null,
+  "needBased": true,
+  "recurring": true,
+  "opens": "2026-09-23",
+  "deadline": "2027-05-01",
+  "requiresLetter": false,
+  "eligibilityNotes": "Most students: May 1, 2027. First-time students at certain community, trade and technical schools: Aug. 1, 2027. Always confirm with your state agency or college.",
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "state-aid-pa-2027-28",
+  "name": "State grants and aid 2027-28 (uses the FAFSA)",
+  "sponsor": "Your state (PA)",
+  "url": "https://studentaid.gov/apply-for-aid/fafsa/fafsa-deadlines",
+  "steps": [
+   "Fill out the FAFSA (see FAFSA above) before this deadline.",
+   "Check your state's own website for any extra form it asks for."
+  ]
+ },
+ {
+  "states": [
+   "RI"
+  ],
+  "minGPA": null,
+  "needBased": true,
+  "recurring": true,
+  "opens": "2026-09-23",
+  "deadline": null,
+  "requiresLetter": false,
+  "eligibilityNotes": "Contact your college's financial aid office for the deadline. Always confirm with your state agency or college.",
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "state-aid-ri-2027-28",
+  "name": "State grants and aid 2027-28 (uses the FAFSA)",
+  "sponsor": "Your state (RI)",
+  "url": "https://studentaid.gov/apply-for-aid/fafsa/fafsa-deadlines",
+  "steps": [
+   "Fill out the FAFSA (see FAFSA above) before this deadline.",
+   "Check your state's own website for any extra form it asks for."
+  ]
+ },
+ {
+  "states": [
+   "SC"
+  ],
+  "minGPA": null,
+  "needBased": true,
+  "recurring": true,
+  "opens": "2026-09-23",
+  "deadline": null,
+  "requiresLetter": false,
+  "eligibilityNotes": "Need-based grants: first come, first served. SC Tuition Grants: Aug. 1, 2027. Always confirm with your state agency or college.",
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "state-aid-sc-2027-28",
+  "name": "State grants and aid 2027-28 (uses the FAFSA)",
+  "sponsor": "Your state (SC)",
+  "url": "https://studentaid.gov/apply-for-aid/fafsa/fafsa-deadlines",
+  "steps": [
+   "Fill out the FAFSA (see FAFSA above) before this deadline.",
+   "Check your state's own website for any extra form it asks for."
+  ]
+ },
+ {
+  "states": [
+   "SD"
+  ],
+  "minGPA": null,
+  "needBased": true,
+  "recurring": true,
+  "opens": "2026-09-23",
+  "deadline": null,
+  "requiresLetter": false,
+  "eligibilityNotes": "Contact your college's financial aid office for the deadline. Always confirm with your state agency or college.",
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "state-aid-sd-2027-28",
+  "name": "State grants and aid 2027-28 (uses the FAFSA)",
+  "sponsor": "Your state (SD)",
+  "url": "https://studentaid.gov/apply-for-aid/fafsa/fafsa-deadlines",
+  "steps": [
+   "Fill out the FAFSA (see FAFSA above) before this deadline.",
+   "Check your state's own website for any extra form it asks for."
+  ]
+ },
+ {
+  "states": [
+   "TN"
+  ],
+  "minGPA": null,
+  "needBased": true,
+  "recurring": true,
+  "opens": "2026-09-23",
+  "deadline": null,
+  "requiresLetter": false,
+  "eligibilityNotes": "Tennessee Student Assistance Award: April 1, 2027 for students who got it in 2026-27; others first come, first served. Lottery scholarships: Sept. 1, 2027 (fall), March 1, 2028 (spring), May 1, 2028 (summer). Always confirm with your state agency or college.",
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "state-aid-tn-2027-28",
+  "name": "State grants and aid 2027-28 (uses the FAFSA)",
+  "sponsor": "Your state (TN)",
+  "url": "https://studentaid.gov/apply-for-aid/fafsa/fafsa-deadlines",
+  "steps": [
+   "Fill out the FAFSA (see FAFSA above) before this deadline.",
+   "Check your state's own website for any extra form it asks for."
+  ]
+ },
+ {
+  "states": [
+   "TX"
+  ],
+  "minGPA": null,
+  "needBased": true,
+  "recurring": true,
+  "opens": "2026-09-23",
+  "deadline": "2027-01-15",
+  "requiresLetter": false,
+  "eligibilityNotes": "Priority date: Jan. 15, 2027. Private and two-year colleges may differ. Always confirm with your state agency or college.",
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "state-aid-tx-2027-28",
+  "name": "State grants and aid 2027-28 (uses the FAFSA)",
+  "sponsor": "Your state (TX)",
+  "url": "https://studentaid.gov/apply-for-aid/fafsa/fafsa-deadlines",
+  "steps": [
+   "Fill out the FAFSA (see FAFSA above) before this deadline.",
+   "Check your state's own website for any extra form it asks for."
+  ]
+ },
+ {
+  "states": [
+   "UT"
+  ],
+  "minGPA": null,
+  "needBased": true,
+  "recurring": true,
+  "opens": "2026-09-23",
+  "deadline": null,
+  "requiresLetter": false,
+  "eligibilityNotes": "Utah Opportunity Scholarship: see opportunityscholarship.org. Other state aid: contact your financial aid office. Always confirm with your state agency or college.",
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "state-aid-ut-2027-28",
+  "name": "State grants and aid 2027-28 (uses the FAFSA)",
+  "sponsor": "Your state (UT)",
+  "url": "https://studentaid.gov/apply-for-aid/fafsa/fafsa-deadlines",
+  "steps": [
+   "Fill out the FAFSA (see FAFSA above) before this deadline.",
+   "Check your state's own website for any extra form it asks for."
+  ]
+ },
+ {
+  "states": [
+   "VT"
+  ],
+  "minGPA": null,
+  "needBased": true,
+  "recurring": true,
+  "opens": "2026-09-23",
+  "deadline": null,
+  "requiresLetter": false,
+  "eligibilityNotes": "As soon as possible after Oct. 1, 2026. Always confirm with your state agency or college.",
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "state-aid-vt-2027-28",
+  "name": "State grants and aid 2027-28 (uses the FAFSA)",
+  "sponsor": "Your state (VT)",
+  "url": "https://studentaid.gov/apply-for-aid/fafsa/fafsa-deadlines",
+  "steps": [
+   "Fill out the FAFSA (see FAFSA above) before this deadline.",
+   "Check your state's own website for any extra form it asks for."
+  ]
+ },
+ {
+  "states": [
+   "VA"
+  ],
+  "minGPA": null,
+  "needBased": true,
+  "recurring": true,
+  "opens": "2026-09-23",
+  "deadline": null,
+  "requiresLetter": false,
+  "eligibilityNotes": "Deadlines vary by college. Contact your college's financial aid office. Always confirm with your state agency or college.",
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "state-aid-va-2027-28",
+  "name": "State grants and aid 2027-28 (uses the FAFSA)",
+  "sponsor": "Your state (VA)",
+  "url": "https://studentaid.gov/apply-for-aid/fafsa/fafsa-deadlines",
+  "steps": [
+   "Fill out the FAFSA (see FAFSA above) before this deadline.",
+   "Check your state's own website for any extra form it asks for."
+  ]
+ },
+ {
+  "states": [
+   "WA"
+  ],
+  "minGPA": null,
+  "needBased": true,
+  "recurring": true,
+  "opens": "2026-09-23",
+  "deadline": null,
+  "requiresLetter": false,
+  "eligibilityNotes": "As soon as possible after Oct. 1, 2026. Aid is given until the money runs out. Always confirm with your state agency or college.",
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "state-aid-wa-2027-28",
+  "name": "State grants and aid 2027-28 (uses the FAFSA)",
+  "sponsor": "Your state (WA)",
+  "url": "https://studentaid.gov/apply-for-aid/fafsa/fafsa-deadlines",
+  "steps": [
+   "Fill out the FAFSA (see FAFSA above) before this deadline.",
+   "Check your state's own website for any extra form it asks for."
+  ]
+ },
+ {
+  "states": [
+   "WV"
+  ],
+  "minGPA": null,
+  "needBased": true,
+  "recurring": true,
+  "opens": "2026-09-23",
+  "deadline": "2027-03-01",
+  "requiresLetter": false,
+  "eligibilityNotes": "PROMISE Scholarship: March 1, 2027. Higher Education Grant and WV Invests: April 15, 2027. Always confirm with your state agency or college.",
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "state-aid-wv-2027-28",
+  "name": "State grants and aid 2027-28 (uses the FAFSA)",
+  "sponsor": "Your state (WV)",
+  "url": "https://studentaid.gov/apply-for-aid/fafsa/fafsa-deadlines",
+  "steps": [
+   "Fill out the FAFSA (see FAFSA above) before this deadline.",
+   "Check your state's own website for any extra form it asks for."
+  ]
+ },
+ {
+  "states": [
+   "WI"
+  ],
+  "minGPA": null,
+  "needBased": true,
+  "recurring": true,
+  "opens": "2026-09-23",
+  "deadline": null,
+  "requiresLetter": false,
+  "eligibilityNotes": "Contact your college's financial aid office for the deadline. Always confirm with your state agency or college.",
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "state-aid-wi-2027-28",
+  "name": "State grants and aid 2027-28 (uses the FAFSA)",
+  "sponsor": "Your state (WI)",
+  "url": "https://studentaid.gov/apply-for-aid/fafsa/fafsa-deadlines",
+  "steps": [
+   "Fill out the FAFSA (see FAFSA above) before this deadline.",
+   "Check your state's own website for any extra form it asks for."
+  ]
+ },
+ {
+  "states": [
+   "WY"
+  ],
+  "minGPA": null,
+  "needBased": true,
+  "recurring": true,
+  "opens": "2026-09-23",
+  "deadline": null,
+  "requiresLetter": false,
+  "eligibilityNotes": "Contact your college's financial aid office for the deadline. Always confirm with your state agency or college.",
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "state-aid-wy-2027-28",
+  "name": "State grants and aid 2027-28 (uses the FAFSA)",
+  "sponsor": "Your state (WY)",
+  "url": "https://studentaid.gov/apply-for-aid/fafsa/fafsa-deadlines",
+  "steps": [
+   "Fill out the FAFSA (see FAFSA above) before this deadline.",
+   "Check your state's own website for any extra form it asks for."
+  ]
+ },
+ {
+  "states": [
+   "AS"
+  ],
+  "minGPA": null,
+  "needBased": true,
+  "recurring": true,
+  "opens": "2026-09-23",
+  "deadline": null,
+  "requiresLetter": false,
+  "eligibilityNotes": "Contact your college's financial aid office for the deadline. Always confirm with your state agency or college.",
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "state-aid-as-2027-28",
+  "name": "State grants and aid 2027-28 (uses the FAFSA)",
+  "sponsor": "Your state (AS)",
+  "url": "https://studentaid.gov/apply-for-aid/fafsa/fafsa-deadlines",
+  "steps": [
+   "Fill out the FAFSA (see FAFSA above) before this deadline.",
+   "Check your state's own website for any extra form it asks for."
+  ]
+ },
+ {
+  "states": [
+   "GU"
+  ],
+  "minGPA": null,
+  "needBased": true,
+  "recurring": true,
+  "opens": "2026-09-23",
+  "deadline": null,
+  "requiresLetter": false,
+  "eligibilityNotes": "Contact your college's financial aid office for the deadline. Always confirm with your state agency or college.",
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "state-aid-gu-2027-28",
+  "name": "State grants and aid 2027-28 (uses the FAFSA)",
+  "sponsor": "Your state (GU)",
+  "url": "https://studentaid.gov/apply-for-aid/fafsa/fafsa-deadlines",
+  "steps": [
+   "Fill out the FAFSA (see FAFSA above) before this deadline.",
+   "Check your state's own website for any extra form it asks for."
+  ]
+ },
+ {
+  "states": [
+   "FM"
+  ],
+  "minGPA": null,
+  "needBased": true,
+  "recurring": true,
+  "opens": "2026-09-23",
+  "deadline": null,
+  "requiresLetter": false,
+  "eligibilityNotes": "Contact your college's financial aid office for the deadline. Always confirm with your state agency or college.",
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "state-aid-fm-2027-28",
+  "name": "State grants and aid 2027-28 (uses the FAFSA)",
+  "sponsor": "Your state (FM)",
+  "url": "https://studentaid.gov/apply-for-aid/fafsa/fafsa-deadlines",
+  "steps": [
+   "Fill out the FAFSA (see FAFSA above) before this deadline.",
+   "Check your state's own website for any extra form it asks for."
+  ]
+ },
+ {
+  "states": [
+   "PW"
+  ],
+  "minGPA": null,
+  "needBased": true,
+  "recurring": true,
+  "opens": "2026-09-23",
+  "deadline": null,
+  "requiresLetter": false,
+  "eligibilityNotes": "Contact your college's financial aid office for the deadline. Always confirm with your state agency or college.",
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "state-aid-pw-2027-28",
+  "name": "State grants and aid 2027-28 (uses the FAFSA)",
+  "sponsor": "Your state (PW)",
+  "url": "https://studentaid.gov/apply-for-aid/fafsa/fafsa-deadlines",
+  "steps": [
+   "Fill out the FAFSA (see FAFSA above) before this deadline.",
+   "Check your state's own website for any extra form it asks for."
+  ]
+ },
+ {
+  "states": [
+   "PR"
+  ],
+  "minGPA": null,
+  "needBased": true,
+  "recurring": true,
+  "opens": "2026-09-23",
+  "deadline": null,
+  "requiresLetter": false,
+  "eligibilityNotes": "Contact your college's financial aid office for the deadline. Always confirm with your state agency or college.",
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "state-aid-pr-2027-28",
+  "name": "State grants and aid 2027-28 (uses the FAFSA)",
+  "sponsor": "Your state (PR)",
+  "url": "https://studentaid.gov/apply-for-aid/fafsa/fafsa-deadlines",
+  "steps": [
+   "Fill out the FAFSA (see FAFSA above) before this deadline.",
+   "Check your state's own website for any extra form it asks for."
+  ]
+ },
+ {
+  "states": [
+   "VI"
+  ],
+  "minGPA": null,
+  "needBased": true,
+  "recurring": true,
+  "opens": "2026-09-23",
+  "deadline": null,
+  "requiresLetter": false,
+  "eligibilityNotes": "Contact your college's financial aid office for the deadline. Always confirm with your state agency or college.",
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "state-aid-vi-2027-28",
+  "name": "State grants and aid 2027-28 (uses the FAFSA)",
+  "sponsor": "Your state (VI)",
+  "url": "https://studentaid.gov/apply-for-aid/fafsa/fafsa-deadlines",
+  "steps": [
+   "Fill out the FAFSA (see FAFSA above) before this deadline.",
+   "Check your state's own website for any extra form it asks for."
+  ]
+ },
+ {
+  "states": [
+   "MH"
+  ],
+  "minGPA": null,
+  "needBased": true,
+  "recurring": true,
+  "opens": "2026-09-23",
+  "deadline": null,
+  "requiresLetter": false,
+  "eligibilityNotes": "As soon as possible after Oct. 1, 2026. Always confirm with your state agency or college.",
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "state-aid-mh-2027-28",
+  "name": "State grants and aid 2027-28 (uses the FAFSA)",
+  "sponsor": "Your state (MH)",
+  "url": "https://studentaid.gov/apply-for-aid/fafsa/fafsa-deadlines",
+  "steps": [
+   "Fill out the FAFSA (see FAFSA above) before this deadline.",
+   "Check your state's own website for any extra form it asks for."
+  ]
+ },
+ {
+  "states": [
+   "MP"
+  ],
+  "minGPA": null,
+  "needBased": true,
+  "recurring": true,
+  "opens": "2026-09-23",
+  "deadline": null,
+  "requiresLetter": false,
+  "eligibilityNotes": "As soon as possible after Oct. 1, 2026. Always confirm with your state agency or college.",
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "state-aid-mp-2027-28",
+  "name": "State grants and aid 2027-28 (uses the FAFSA)",
+  "sponsor": "Your state (MP)",
+  "url": "https://studentaid.gov/apply-for-aid/fafsa/fafsa-deadlines",
+  "steps": [
+   "Fill out the FAFSA (see FAFSA above) before this deadline.",
+   "Check your state's own website for any extra form it asks for."
+  ]
+ },
+ {
+  "states": [
+   "CA"
+  ],
+  "minGPA": null,
+  "needBased": true,
+  "recurring": true,
+  "opens": null,
+  "deadline": "2027-03-02",
+  "requiresLetter": false,
+  "eligibilityNotes": "Deadline: March 2, 2027, same as most California state aid. A state application for students who can't use the FAFSA, such as undocumented students. Who qualifies is set by the state; check its website. Apply as early as you can.",
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "state-alt-ca-2027-28",
+  "name": "California Dream Act Application (CADAA)",
+  "sponsor": "California Student Aid Commission",
+  "url": "https://dream.csac.ca.gov",
+  "noFAFSA": true,
+  "steps": [
+   "Open the state's website and find this application.",
+   "Check who qualifies and the deadline.",
+   "Fill it out instead of the FAFSA."
+  ]
+ },
+ {
+  "states": [
+   "CO"
+  ],
+  "minGPA": null,
+  "needBased": true,
+  "recurring": true,
+  "opens": null,
+  "deadline": null,
+  "requiresLetter": false,
+  "eligibilityNotes": "A state application for students who can't use the FAFSA, such as undocumented students. Who qualifies is set by the state; check its website. Apply as early as you can.",
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "state-alt-co-2027-28",
+  "name": "Colorado Application for State Financial Aid (CASFA)",
+  "sponsor": "Colorado Department of Higher Education",
+  "url": "https://cdhe.colorado.gov",
+  "noFAFSA": true,
+  "steps": [
+   "Open the state's website and find this application.",
+   "Check who qualifies and the deadline.",
+   "Fill it out instead of the FAFSA."
+  ]
+ },
+ {
+  "states": [
+   "IL"
+  ],
+  "minGPA": null,
+  "needBased": true,
+  "recurring": true,
+  "opens": null,
+  "deadline": null,
+  "requiresLetter": false,
+  "eligibilityNotes": "A state application for students who can't use the FAFSA, such as undocumented students. Who qualifies is set by the state; check its website. Apply as early as you can.",
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "state-alt-il-2027-28",
+  "name": "Alternative Application for Illinois Financial Aid",
+  "sponsor": "Illinois Student Assistance Commission",
+  "url": "https://www.isac.org",
+  "noFAFSA": true,
+  "steps": [
+   "Open the state's website and find this application.",
+   "Check who qualifies and the deadline.",
+   "Fill it out instead of the FAFSA."
+  ]
+ },
+ {
+  "states": [
+   "MD"
+  ],
+  "minGPA": null,
+  "needBased": true,
+  "recurring": true,
+  "opens": null,
+  "deadline": null,
+  "requiresLetter": false,
+  "eligibilityNotes": "A state application for students who can't use the FAFSA, such as undocumented students. Who qualifies is set by the state; check its website. Apply as early as you can.",
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "state-alt-md-2027-28",
+  "name": "Maryland State Financial Aid Application (MSFAA)",
+  "sponsor": "Maryland Higher Education Commission",
+  "url": "https://mhec.maryland.gov",
+  "noFAFSA": true,
+  "steps": [
+   "Open the state's website and find this application.",
+   "Check who qualifies and the deadline.",
+   "Fill it out instead of the FAFSA."
+  ]
+ },
+ {
+  "states": [
+   "MA"
+  ],
+  "minGPA": null,
+  "needBased": true,
+  "recurring": true,
+  "opens": null,
+  "deadline": null,
+  "requiresLetter": false,
+  "eligibilityNotes": "A state application for students who can't use the FAFSA, such as undocumented students. Who qualifies is set by the state; check its website. Apply as early as you can.",
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "state-alt-ma-2027-28",
+  "name": "Massachusetts Application for State Financial Aid (MASFA)",
+  "sponsor": "Massachusetts Office of Student Financial Assistance",
+  "url": "https://www.mass.edu/osfa",
+  "noFAFSA": true,
+  "steps": [
+   "Open the state's website and find this application.",
+   "Check who qualifies and the deadline.",
+   "Fill it out instead of the FAFSA."
+  ]
+ },
+ {
+  "states": [
+   "MN"
+  ],
+  "minGPA": null,
+  "needBased": true,
+  "recurring": true,
+  "opens": null,
+  "deadline": null,
+  "requiresLetter": false,
+  "eligibilityNotes": "A state application for students who can't use the FAFSA, such as undocumented students. Who qualifies is set by the state; check its website. Apply as early as you can.",
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "state-alt-mn-2027-28",
+  "name": "Minnesota Dream Act Application",
+  "sponsor": "Minnesota Office of Higher Education",
+  "url": "https://www.ohe.state.mn.us",
+  "noFAFSA": true,
+  "steps": [
+   "Open the state's website and find this application.",
+   "Check who qualifies and the deadline.",
+   "Fill it out instead of the FAFSA."
+  ]
+ },
+ {
+  "states": [
+   "NJ"
+  ],
+  "minGPA": null,
+  "needBased": true,
+  "recurring": true,
+  "opens": null,
+  "deadline": null,
+  "requiresLetter": false,
+  "eligibilityNotes": "A state application for students who can't use the FAFSA, such as undocumented students. Who qualifies is set by the state; check its website. Apply as early as you can.",
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "state-alt-nj-2027-28",
+  "name": "New Jersey Alternative Financial Aid Application",
+  "sponsor": "NJ Higher Education Student Assistance Authority",
+  "url": "https://www.hesaa.org",
+  "noFAFSA": true,
+  "steps": [
+   "Open the state's website and find this application.",
+   "Check who qualifies and the deadline.",
+   "Fill it out instead of the FAFSA."
+  ]
+ },
+ {
+  "states": [
+   "NM"
+  ],
+  "minGPA": null,
+  "needBased": true,
+  "recurring": true,
+  "opens": null,
+  "deadline": null,
+  "requiresLetter": false,
+  "eligibilityNotes": "A state application for students who can't use the FAFSA, such as undocumented students. Who qualifies is set by the state; check its website. Apply as early as you can.",
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "state-alt-nm-2027-28",
+  "name": "New Mexico FAFSA Alternative Application (NMFAA)",
+  "sponsor": "New Mexico Higher Education Department",
+  "url": "https://hed.nm.gov",
+  "noFAFSA": true,
+  "steps": [
+   "Open the state's website and find this application.",
+   "Check who qualifies and the deadline.",
+   "Fill it out instead of the FAFSA."
+  ]
+ },
+ {
+  "states": [
+   "NY"
+  ],
+  "minGPA": null,
+  "needBased": true,
+  "recurring": true,
+  "opens": null,
+  "deadline": null,
+  "requiresLetter": false,
+  "eligibilityNotes": "A state application for students who can't use the FAFSA, such as undocumented students. Who qualifies is set by the state; check its website. Apply as early as you can.",
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "state-alt-ny-2027-28",
+  "name": "New York State DREAM Act Application",
+  "sponsor": "NYS Higher Education Services Corporation",
+  "url": "https://www.hesc.ny.gov",
+  "noFAFSA": true,
+  "steps": [
+   "Open the state's website and find this application.",
+   "Check who qualifies and the deadline.",
+   "Fill it out instead of the FAFSA."
+  ]
+ },
+ {
+  "states": [
+   "OR"
+  ],
+  "minGPA": null,
+  "needBased": true,
+  "recurring": true,
+  "opens": null,
+  "deadline": null,
+  "requiresLetter": false,
+  "eligibilityNotes": "A state application for students who can't use the FAFSA, such as undocumented students. Who qualifies is set by the state; check its website. Apply as early as you can.",
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "state-alt-or-2027-28",
+  "name": "Oregon Student Aid Application (ORSAA)",
+  "sponsor": "Oregon Office of Student Access and Completion",
+  "url": "https://oregonstudentaid.gov/daca-undocumented-students/",
+  "noFAFSA": true,
+  "steps": [
+   "Open the state's website and find this application.",
+   "Check who qualifies and the deadline.",
+   "Fill it out instead of the FAFSA."
+  ]
+ },
+ {
+  "states": [
+   "WA"
+  ],
+  "minGPA": null,
+  "needBased": true,
+  "recurring": true,
+  "opens": null,
+  "deadline": null,
+  "requiresLetter": false,
+  "eligibilityNotes": "A state application for students who can't use the FAFSA, such as undocumented students. Who qualifies is set by the state; check its website. Apply as early as you can.",
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "state-alt-wa-2027-28",
+  "name": "Washington Application for State Financial Aid (WASFA)",
+  "sponsor": "Washington Student Achievement Council",
+  "url": "https://wsac.wa.gov",
+  "noFAFSA": true,
+  "steps": [
+   "Open the state's website and find this application.",
+   "Check who qualifies and the deadline.",
+   "Fill it out instead of the FAFSA."
+  ]
+ },
+ {
+  "states": [
+   "VA"
+  ],
+  "minGPA": null,
+  "needBased": true,
+  "recurring": true,
+  "opens": null,
+  "deadline": null,
+  "requiresLetter": false,
+  "eligibilityNotes": "A state application for students who can't use the FAFSA, such as undocumented students. Who qualifies is set by the state; check its website. Apply as early as you can.",
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "state-alt-va-2027-28",
+  "name": "Virginia Alternative State Aid Application",
+  "sponsor": "State Council of Higher Education for Virginia",
+  "url": "https://www.schev.edu",
+  "noFAFSA": true,
+  "steps": [
+   "Open the state's website and find this application.",
+   "Check who qualifies and the deadline.",
+   "Fill it out instead of the FAFSA."
+  ]
+ },
+ {
+  "states": [],
+  "minGPA": 2.5,
+  "needBased": true,
+  "recurring": true,
+  "opens": "2026-11-01",
+  "deadline": "2027-02-28",
+  "requiresLetter": false,
+  "eligibilityNotes": "For undocumented students, with or without DACA or TPS, who came to the U.S. before Nov. 1, 2020 and before age 16, have at least a 2.5 GPA and significant unmet financial need, and qualify for in-state tuition at a TheDream.US partner college. Applicants are told in late April.",
+  "forKinds": [
+   2,
+   3
+  ],
+  "id": "thedreamus-national-2027-28",
+  "name": "TheDream.US National Scholarship 2027-28",
+  "sponsor": "TheDream.US",
+  "url": "https://www.thedream.us/scholarships/national-scholarship/",
+  "noFAFSA": true,
+  "steps": [
+   "Find a TheDream.US partner college near you on thedream.us.",
+   "Gather transcripts, proof of immigration status, recommendation letters, and your essays.",
+   "Apply online between Nov. 1, 2026 and Feb. 28, 2027."
+  ],
+  "noCitizenship": true
+ },
+ {
+  "states": [],
+  "minGPA": 2.5,
+  "needBased": true,
+  "recurring": true,
+  "opens": "2026-11-01",
+  "deadline": "2027-01-31",
+  "requiresLetter": false,
+  "eligibilityNotes": "For undocumented students, with or without DACA or TPS, who live in and graduated high school in a state where Dreamers can't get in-state tuition or state aid. Pays for a bachelor's degree at an Opportunity partner college, which may be in another state.",
+  "forKinds": [
+   3
+  ],
+  "id": "thedreamus-opportunity-2027-28",
+  "name": "TheDream.US Opportunity Scholarship 2027-28",
+  "sponsor": "TheDream.US",
+  "url": "https://www.thedream.us/scholarships/",
+  "noFAFSA": true,
+  "steps": [
+   "Check on thedream.us that your state is one of the Opportunity states.",
+   "Apply online between Nov. 1, 2026 and Jan. 31, 2027."
+  ],
+  "noCitizenship": true
+ },
+ {
+  "states": [],
+  "minGPA": null,
+  "needBased": true,
+  "recurring": true,
+  "opens": "2026-11-15",
+  "deadline": "2027-01-15",
+  "requiresLetter": false,
+  "eligibilityNotes": "For Asian American and Pacific Islander students at 2-year and 4-year colleges. Selection puts students with significant financial need first. Applicants are told by May 31, 2027.",
+  "forKinds": [
+   2,
+   3
+  ],
+  "id": "apia-scholars-2027-28",
+  "name": "APIA Scholarship 2027-28",
+  "sponsor": "APIA Scholars",
+  "url": "https://apiascholars.org/scholarships",
+  "steps": [
+   "One application covers every APIA scholarship.",
+   "It has one essay question and needs no recommendation letters.",
+   "Apply online between Nov. 15, 2026 and Jan. 15, 2027 (11:59 pm Eastern)."
+  ]
+ },
+ {
+  "states": [],
+  "minGPA": null,
+  "needBased": true,
+  "recurring": true,
+  "opens": null,
+  "deadline": "2027-02-15",
+  "requiresLetter": false,
+  "eligibilityNotes": "For students of Hispanic heritage who are U.S. citizens, permanent legal residents, or DACA, planning to go full-time to a four-year university. Awards from $500 to $5,000. The application usually opens in January; check HSF.net for the exact date.",
+  "forKinds": [
+   3
+  ],
+  "id": "hsf-scholar-2027-28",
+  "name": "HSF Scholar Program 2027-28",
+  "sponsor": "Hispanic Scholarship Fund",
+  "url": "https://www.hsf.net/scholarship",
+  "steps": [
+   "Make a myHSF account at HSF.net.",
+   "Fill out the FAFSA (see FAFSA above).",
+   "Apply before Feb. 15, 2027."
+  ]
+ },
+ {
+  "states": [
+   "TX"
+  ],
+  "minGPA": 2.4,
+  "needBased": true,
+  "recurring": true,
+  "opens": "2026-10-01",
+  "deadline": "2027-01-12",
+  "requiresLetter": false,
+  "eligibilityNotes": "For 2027: high school seniors graduating from a Texas high school who took part in an approved college readiness program in grades 11 and 12, plan to go to a four-year public college or university in Texas, are Pell Grant eligible, and have at least a 2.4 GPA.",
+  "forKinds": [
+   3
+  ],
+  "id": "dell-scholars-2027",
+  "name": "Dell Scholars Program 2027",
+  "sponsor": "Michael & Susan Dell Foundation",
+  "url": "https://www.dellscholars.org/students/",
+  "steps": [
+   "Take the eligibility quiz at apply.dellscholars.org.",
+   "Fill out the FAFSA (Pell Grant eligibility comes from it).",
+   "Apply by Jan. 12, 2027.",
+   "Finalists are announced Jan. 21, 2027, and finalist materials are due March 31, 2027."
+  ]
+ },
+ {
+  "states": [],
+  "minGPA": null,
+  "needBased": true,
+  "recurring": true,
+  "opens": null,
+  "deadline": null,
+  "requiresLetter": false,
+  "eligibilityNotes": "Scholarships for students with DACA who are high school seniors, high school graduates, or in college working toward a bachelor's degree, and who are willing to attend one of its partner schools. Dates for the next round aren't posted yet; check the website.",
+  "forKinds": [
+   3
+  ],
+  "id": "golden-door-scholars",
+  "name": "Golden Door Scholars",
+  "sponsor": "Golden Door Scholars",
+  "url": "https://www.goldendoorscholars.org/future-scholars",
+  "noFAFSA": true,
+  "noCitizenship": true,
+  "steps": [
+   "Read the eligibility questions on goldendoorscholars.org.",
+   "Look at the list of partner schools.",
+   "Watch the website for the next application dates."
+  ]
+ },
+ {
+  "states": [
+   "CA"
+  ],
+  "minGPA": null,
+  "needBased": true,
+  "recurring": true,
+  "opens": "2026-12-15",
+  "deadline": null,
+  "requiresLetter": false,
+  "eligibilityNotes": "For San Diego County residents: most awards need at least one year living in the county, with parents filing taxes there. One application covers more than 150 scholarships for community college, university, career and technical school, and graduate students. Undocumented and California Dream Act students can apply for the scholarships that aren't limited to citizens or permanent residents. Opens Dec. 15, 2026. Letters of recommendation are due Jan. 26, 2027. The deadline isn't posted yet.",
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "san-diego-foundation-csa-2027-28",
+  "name": "San Diego Foundation Common Scholarship Application 2027-28",
+  "sponsor": "The San Diego Foundation",
+  "url": "https://www.sdfoundation.org/students/",
+  "steps": [
+   "Fill out the FAFSA, or the California Dream Act Application (both are accepted).",
+   "Ask for letters of recommendation early; they are due Jan. 26, 2027 at 2 pm.",
+   "Fill out the one Common Scholarship Application after it opens on Dec. 15, 2026."
+  ],
+  "near": [
+   33.03,
+   -116.74
+  ],
+  "radiusMiles": 45
+ },
+ {
+  "states": [],
+  "minGPA": null,
+  "needBased": true,
+  "recurring": true,
+  "opens": "2026-09-03",
+  "deadline": "2026-12-01",
+  "requiresLetter": false,
+  "eligibilityNotes": "For Black/African American students who are high school seniors when they apply. Final deadline: Dec. 1.",
+  "forKinds": [
+   3
+  ],
+  "id": "ron-brown-2027",
+  "name": "Ron Brown Scholar Program",
+  "sponsor": "Ron Brown Scholar Program (CAP Charitable Foundation)",
+  "url": "https://ronbrown.org/apply/faq/",
+  "steps": [
+   "Read the eligibility rules on ronbrown.org.",
+   "Gather your transcript, essay and recommendation.",
+   "Submit the complete application by Dec. 1, 2026."
+  ]
+ },
+ {
+  "states": [],
+  "minGPA": null,
+  "needBased": true,
+  "recurring": true,
+  "opens": "2026-10-15",
+  "deadline": "2026-12-15",
+  "requiresLetter": false,
+  "eligibilityNotes": "For high school seniors, and for Burger King employees and their families, going to college or a vocational or technical school. You don't need to work at Burger King to apply as a senior. Deadline: Dec. 15, 2026 at 11:59 pm Central. Applications received after the program's limit are not reviewed, so apply early.",
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "burger-king-scholars-2027-28",
+  "name": "BURGER KING Scholars 2027-28",
+  "sponsor": "Burger King Foundation (run by Scholarship America)",
+  "url": "https://scholarshipamerica.org/scholarship/burgerking/",
+  "steps": [
+   "Open the application from Scholarship America's Burger King Scholars page.",
+   "Have your transcript and activities ready.",
+   "Apply as early as you can, before Dec. 15, 2026."
+  ]
+ },
+ {
+  "states": [],
+  "minGPA": null,
+  "needBased": true,
+  "recurring": true,
+  "opens": "2026-09-01",
+  "deadline": "2027-01-14",
+  "requiresLetter": false,
+  "eligibilityNotes": "For students graduating from high school in spring 2027 who plan to go full-time to an accredited four-year college in fall 2027. The application, letter of recommendation and CSS Profile are due by 5 pm Eastern on Jan. 14, 2027. Includes mentoring and support during college.",
+  "forKinds": [
+   3
+  ],
+  "id": "jackie-robinson-2027",
+  "name": "Jackie Robinson Foundation Scholarship",
+  "sponsor": "Jackie Robinson Foundation",
+  "url": "https://jackierobinson.org/apply/",
+  "steps": [
+   "Ask an adult for one letter of recommendation early.",
+   "Have your high school transcript, college plans, and an ACT or SAT score ready.",
+   "Fill out the CSS Profile.",
+   "Submit everything online by 5 pm Eastern on Jan. 14, 2027."
+  ]
+ },
+ {
+  "states": [],
+  "minGPA": null,
+  "needBased": true,
+  "recurring": true,
+  "opens": "2027-02-01",
+  "deadline": "2027-05-31",
+  "requiresLetter": false,
+  "eligibilityNotes": "For American Indian and Alaska Native students going full-time to a tribal college or an accredited nonprofit college or university, with at least a 2.0 GPA. One online application matches you with every program you qualify for. The application opens Feb. 1 each year; applying by May 31 gets priority review. Confirm this year's dates on collegefund.org.",
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "aicf-full-circle-2027-28",
+  "name": "American Indian College Fund: Full Circle Scholarship",
+  "sponsor": "American Indian College Fund",
+  "url": "https://collegefund.org/students/scholarships/college-students/",
+  "steps": [
+   "Have your tribal enrollment or descendancy information ready.",
+   "Fill out the one online application after it opens on Feb. 1.",
+   "Apply by May 31 for priority review."
+  ]
+ }
+]
