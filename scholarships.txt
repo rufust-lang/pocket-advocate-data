@@ -2089,5 +2089,336 @@
    "Fill out the one online application after it opens on Feb. 1.",
    "Apply by May 31 for priority review."
   ]
+ },
+ {
+  "states": [
+   "CA"
+  ],
+  "minGPA": null,
+  "needBased": true,
+  "recurring": true,
+  "opens": "2027-01-04",
+  "deadline": "2027-03-12",
+  "requiresLetter": false,
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "sacramento-region-cf-2027",
+  "name": "Sacramento Region Community Foundation Scholarships 2027",
+  "sponsor": "Sacramento Region Community Foundation",
+  "url": "https://www.sacregcf.org/students/",
+  "near": [
+   38.58,
+   -121.49
+  ],
+  "radiusMiles": 60,
+  "eligibilityNotes": "Dozens of scholarships for students in the Sacramento region (El Dorado, Placer, Sacramento and Yolo counties, plus some schools and districts). Opens Jan. 4, 2027. Most scholarships close March 12, 2027. A FAFSA or California Dream Act Application is needed for the financial-need scholarships.",
+  "steps": [
+   "Fill out the FAFSA or the California Dream Act Application.",
+   "After Jan. 4, 2027, create an account and fill out the general application.",
+   "Apply to each scholarship the system recommends for you.",
+   "Ask for reference letters early. They are due no later than 1 week after the deadline."
+  ]
+ },
+ {
+  "states": [
+   "TX"
+  ],
+  "minGPA": null,
+  "needBased": false,
+  "recurring": true,
+  "opens": "2026-12-01",
+  "deadline": "2027-02-24",
+  "requiresLetter": false,
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "san-antonio-area-foundation-2027",
+  "name": "San Antonio Area Foundation EPIC Scholars Application 2027",
+  "sponsor": "San Antonio Area Foundation",
+  "url": "https://saafdn.org/scholarships/apply-for-a-scholarship/",
+  "near": [
+   29.42,
+   -98.49
+  ],
+  "radiusMiles": 60,
+  "eligibilityNotes": "One application (the EPIC Scholars Application, formerly the common application) for many scholarship funds in the San Antonio area. For high school seniors, college students and returning adults. Most applications open Dec. 1 and close Feb. 24. Some scholarships have other dates.",
+  "steps": [
+   "Get a transcript that shows your name, your school's name, your most recent semester grades and your cumulative GPA.",
+   "Create an account in the Foundation's portal after Dec. 1, 2026.",
+   "Fill out the EPIC Scholars Application before Feb. 24, 2027."
+  ]
+ },
+ {
+  "states": [
+   "TX"
+  ],
+  "minGPA": null,
+  "needBased": false,
+  "recurring": true,
+  "opens": "2027-01-15",
+  "deadline": null,
+  "requiresLetter": false,
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "communities-foundation-texas-2027",
+  "name": "Communities Foundation of Texas Scholarships 2027",
+  "sponsor": "Communities Foundation of Texas",
+  "url": "https://www.cftexas.org/apply-to-a-cft-scholarship",
+  "near": [
+   32.78,
+   -96.8
+  ],
+  "radiusMiles": 60,
+  "eligibilityNotes": "Dallas-area scholarships through one universal application, which reopens Jan. 15, 2027. Each scholarship has its own rules and deadline. The listed deadlines run from March 1 to May 15, 2027.",
+  "steps": [
+   "Read the list of scholarships and their rules on the Foundation's page.",
+   "Starting Jan. 15, 2027, fill out the universal application.",
+   "Finish each scholarship's own questions before its deadline."
+  ]
+ },
+ {
+  "states": [
+   "FL"
+  ],
+  "minGPA": null,
+  "needBased": false,
+  "recurring": true,
+  "opens": "2026-12-01",
+  "deadline": "2027-02-01",
+  "requiresLetter": false,
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "community-foundation-tampa-bay-2027",
+  "name": "Community Foundation Tampa Bay Common Scholarship 2027",
+  "sponsor": "Community Foundation Tampa Bay",
+  "url": "https://www.cftampabay.org/student-scholarships",
+  "near": [
+   28.05,
+   -82.5
+  ],
+  "radiusMiles": 60,
+  "eligibilityNotes": "One application for 40+ scholarships. Most awards are for students from Hillsborough, Pinellas, Pasco, Hernando and Citrus counties. For high school seniors, college students and adults returning to school, for certificates, technical programs and degrees. Opens Dec. 1, 2026. Deadline Feb. 1, 2027.",
+  "steps": [
+   "Starting Dec. 1, 2026, open the Common Scholarship application.",
+   "Fill it out once. It matches you to the scholarships you can get.",
+   "Submit before Feb. 1, 2027."
+  ]
+ },
+ {
+  "states": [
+   "NY"
+  ],
+  "minGPA": 2.0,
+  "needBased": true,
+  "recurring": true,
+  "opens": null,
+  "deadline": null,
+  "requiresLetter": false,
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "community-foundation-greater-buffalo-2027",
+  "name": "Community Foundation for Greater Buffalo Scholarships 2027-28",
+  "sponsor": "Community Foundation for Greater Buffalo",
+  "url": "https://www.cfgb.org/individuals-families/scholarships/",
+  "near": [
+   42.75,
+   -78.55
+  ],
+  "radiusMiles": 70,
+  "eligibilityNotes": "For students with a permanent address in Allegany, Cattaraugus, Chautauqua, Erie, Genesee, Niagara, Orleans or Wyoming county. You need at least a C (2.0) average. The 2027-28 dates aren't posted yet. Last year's deadline was May 1. Text SCHOLARSHIP to 855-628-3360 for deadline alerts.",
+  "steps": [
+   "Fill out the FAFSA and keep your Student Aid Report.",
+   "Save the award letters from every college on your application.",
+   "Upload a report card with at least two marking periods (or your latest college grades).",
+   "Apply online at cfgbscholarships.org before the deadline."
+  ]
+ },
+ {
+  "states": [
+   "NY"
+  ],
+  "minGPA": null,
+  "needBased": false,
+  "recurring": true,
+  "opens": "2026-12-01",
+  "deadline": "2027-02-28",
+  "requiresLetter": false,
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "rochester-area-cf-2027",
+  "name": "Rochester Area Community Foundation Consolidated Scholarship Application 2027",
+  "sponsor": "Rochester Area Community Foundation",
+  "url": "https://www.racf.org/scholarships/",
+  "near": [
+   43.0,
+   -77.45
+  ],
+  "radiusMiles": 60,
+  "eligibilityNotes": "One application for 55+ scholarships. Most are for students who live in Genesee, Livingston, Monroe, Ontario, Orleans, Seneca, Wayne or Yates county, or who go to school there. Open Dec. 1 to Feb. 28.",
+  "steps": [
+   "Starting Dec. 1, 2026, log in to the Foundation's Scholarship Portal.",
+   "Fill out the Consolidated Scholarship Application.",
+   "Submit before Feb. 28, 2027."
+  ]
+ },
+ {
+  "states": [
+   "IL"
+  ],
+  "minGPA": null,
+  "needBased": false,
+  "recurring": true,
+  "opens": "2026-12-01",
+  "deadline": "2027-02-01",
+  "requiresLetter": false,
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "community-foundation-northern-illinois-2027",
+  "name": "Community Foundation of Northern Illinois Scholarships 2027",
+  "sponsor": "Community Foundation of Northern Illinois",
+  "url": "https://www.cfnil.org/scholarships/",
+  "near": [
+   42.27,
+   -89.09
+  ],
+  "radiusMiles": 50,
+  "eligibilityNotes": "One universal application for scholarships in the Rockford area, including Boone, Jo Daviess, McHenry, Ogle, Stephenson and Winnebago counties. There are three cycles: Fall (Nov. 1 to Jan. 1), Winter (Dec. 1 to Feb. 1) and Spring (Mar. 1 to Apr. 1). Some scholarships are open year round.",
+  "steps": [
+   "Create an account in the Foundation's scholarship portal.",
+   "Fill out the one universal application during an open cycle.",
+   "The portal matches you to the scholarships you can get."
+  ]
+ },
+ {
+  "states": [
+   "OH"
+  ],
+  "minGPA": null,
+  "needBased": false,
+  "recurring": true,
+  "opens": null,
+  "deadline": null,
+  "requiresLetter": false,
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "columbus-foundation-2027",
+  "name": "The Columbus Foundation Universal Scholarship Application 2027",
+  "sponsor": "The Columbus Foundation",
+  "url": "https://columbusfoundation.org/scholarships",
+  "eligibilityNotes": "One application for more than 100 scholarships. Each scholarship has its own rules. The 2027 dates aren't posted yet. Last year's deadline was March 9. Most ask for a one-page essay, transcripts, a FAFSA Submission Summary and two letters of recommendation.",
+  "steps": [
+   "Fill out the FAFSA and save your FAFSA Submission Summary.",
+   "Ask for two letters of recommendation: one from school and one from work or volunteering.",
+   "Write a one-page essay.",
+   "Fill out the Universal Scholarship Application when it opens."
+  ]
+ },
+ {
+  "states": [
+   "GA"
+  ],
+  "minGPA": null,
+  "needBased": false,
+  "recurring": true,
+  "opens": "2026-12-14",
+  "deadline": "2027-03-01",
+  "requiresLetter": false,
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "community-foundation-greater-atlanta-2027",
+  "name": "Community Foundation for Greater Atlanta General Scholarship 2027-28",
+  "sponsor": "Community Foundation for Greater Atlanta",
+  "url": "https://cfgreateratlanta.org/?p=1099",
+  "eligibilityNotes": "One application for 12 scholarships. You must plan to enroll full-time in a college or career program in the 2027-28 school year. Opens Dec. 14, 2026. Deadline March 1, 2027.",
+  "steps": [
+   "Starting Dec. 14, 2026, open the general scholarship application.",
+   "Read each scholarship's rules and answer every question.",
+   "Submit before March 1, 2027."
+  ]
+ },
+ {
+  "states": [
+   "NC",
+   "SC"
+  ],
+  "minGPA": null,
+  "needBased": false,
+  "recurring": true,
+  "opens": "2026-12-01",
+  "deadline": "2027-03-05",
+  "requiresLetter": false,
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "foundation-for-the-carolinas-2027",
+  "name": "Foundation For The Carolinas Scholarships 2027-28",
+  "sponsor": "Foundation For The Carolinas",
+  "url": "https://www.fftc.org/node/9566",
+  "eligibilityNotes": "Scholarships for students across the Carolinas. Each scholarship has its own rules. The 2027-28 application cycle runs Dec. 1, 2026 to March 5, 2027.",
+  "steps": [
+   "Starting Dec. 1, 2026, open the Foundation's scholarship application site.",
+   "Answer the prequalification questions to see which scholarships fit you.",
+   "Finish each part of the application before March 5, 2027."
+  ]
+ },
+ {
+  "states": [
+   "MI"
+  ],
+  "minGPA": null,
+  "needBased": false,
+  "recurring": true,
+  "opens": "2026-12-01",
+  "deadline": "2027-02-26",
+  "requiresLetter": false,
+  "forKinds": [
+   1,
+   2,
+   3
+  ],
+  "id": "community-foundation-southeast-michigan-2027",
+  "name": "Community Foundation for Southeast Michigan Scholarships 2027",
+  "sponsor": "Community Foundation for Southeast Michigan",
+  "url": "https://cfsem.org/scholarships/scholarship-application/",
+  "near": [
+   42.45,
+   -83.3
+  ],
+  "radiusMiles": 60,
+  "eligibilityNotes": "One application for all of the Community Foundation's scholarships in the Detroit area. Opens Dec. 1, 2026. Deadline Feb. 26, 2027 at 11:59 pm Eastern. Up to two letters of recommendation are optional. High school email addresses aren't accepted.",
+  "steps": [
+   "Choose up to two people to write letters of recommendation (optional).",
+   "Starting Dec. 1, 2026, register with a personal email address, not a high school one.",
+   "Upload your transcript and answer the questions about activities, work and achievements.",
+   "Write the essays and submit before 11:59 pm Eastern on Feb. 26, 2027."
+  ]
  }
 ]
