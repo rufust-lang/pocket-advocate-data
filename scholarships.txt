@@ -1681,7 +1681,7 @@
   "id": "state-alt-nj-2027-28",
   "name": "New Jersey Alternative Financial Aid Application",
   "sponsor": "NJ Higher Education Student Assistance Authority",
-  "url": "https://www.hesaa.org",
+  "url": "https://www.hesaa.org/Pages/financialaidhub.aspx",
   "noFAFSA": true,
   "steps": [
    "Open the state's website and find this application.",
@@ -1940,30 +1940,6 @@
    "Fill out the FAFSA (Pell Grant eligibility comes from it).",
    "Apply by Jan. 12, 2027.",
    "Finalists are announced Jan. 21, 2027, and finalist materials are due March 31, 2027."
-  ]
- },
- {
-  "states": [],
-  "minGPA": null,
-  "needBased": true,
-  "recurring": true,
-  "opens": null,
-  "deadline": null,
-  "requiresLetter": false,
-  "eligibilityNotes": "Scholarships for students with DACA who are high school seniors, high school graduates, or in college working toward a bachelor's degree, and who are willing to attend one of its partner schools. Dates for the next round aren't posted yet; check the website.",
-  "forKinds": [
-   3
-  ],
-  "id": "golden-door-scholars",
-  "name": "Golden Door Scholars",
-  "sponsor": "Golden Door Scholars",
-  "url": "https://www.goldendoorscholars.org/future-scholars",
-  "noFAFSA": true,
-  "noCitizenship": true,
-  "steps": [
-   "Read the eligibility questions on goldendoorscholars.org.",
-   "Look at the list of partner schools.",
-   "Watch the website for the next application dates."
   ]
  },
  {

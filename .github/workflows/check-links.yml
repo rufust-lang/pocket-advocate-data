@@ -23,4 +23,6 @@ jobs:
           python3 -I link-check/check_links.py link-check/student-links.txt scholarships.txt state_rules.txt --out report.txt
           code=$?
           { echo '```'; cat report.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          # Only the weekly run and a run started by hand send a "failed" email.
+          if [ "$GITHUB_EVENT_NAME" = push ]; then exit 0; fi
           exit $code

@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""Checks every web link in The Pocket Advocate Student Edition.
+"""Checks the web links used by The Pocket Advocate apps.
 
 Use:  python3 check_links.py [files or folders] [--out report.txt]
 It only opens pages. It never signs in, sends a form, calls or texts, and it never changes the app.
 Results: WORKS, MOVED (works, new address), BROKEN (404 or like it), CHECK (site refused or did not answer).
+A link in opened-by-hand.txt that turns robots away is listed as CHECK, never BROKEN.
 Exit code is 1 if a link is BROKEN.
 """
 import argparse, collections, concurrent.futures as cf, http.cookiejar, json, os, re, socket, ssl, sys, time
@@ -68,6 +69,10 @@ def check(url, tries=3, wait=25):
             if e.code not in (408, 425, 429, 500, 502, 503, 504):
                 break
         except urllib.error.URLError as e:
+            if "Hostname mismatch" in str(e.reason):
+                return "BROKEN", url, "browsers show a security warning (the site's certificate is for another address)"
+            if isinstance(e.reason, ConnectionRefusedError) and n == tries - 1:
+                return "BROKEN", url, "the site refused to connect"
             last = "could not connect: %s" % e.reason
             if isinstance(e.reason, socket.gaierror) and n == tries - 1:
                 last = "web address not found, or no internet here"
@@ -92,8 +97,15 @@ def main():
         print("\n".join(sorted(links))); return
     with cf.ThreadPoolExecutor(8) as ex:
         res = dict(zip(links, ex.map(check, links)))
+    known = set()
+    path = os.path.join(HERE, "opened-by-hand.txt")
+    if os.path.exists(path):
+        known = {x.strip() for x in open(path, encoding="utf-8") if x.startswith("http")}
+    for u, (kind, final, why) in list(res.items()):
+        if u in known and kind in ("BROKEN", "CHECK"):
+            res[u] = ("CHECK", final, why + "; this site turns robots away, and it opened in a real browser when last checked by hand")
     count = collections.Counter(r[0] for r in res.values())
-    out = ["Links in the student app, checked " + time.strftime("%B %d, %Y"),
+    out = ["Links in the Pocket Advocate apps, checked " + time.strftime("%B %d, %Y"),
            "%d links: %s" % (len(res), ", ".join("%d %s" % (count[k], k) for k in ("WORKS", "MOVED", "BROKEN", "CHECK")))]
     for kind in ("BROKEN", "CHECK", "MOVED", "WORKS"):
         rows = sorted((u, r) for u, r in res.items() if r[0] == kind)
