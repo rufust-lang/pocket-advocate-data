@@ -1681,7 +1681,7 @@
   "id": "state-alt-nj-2027-28",
   "name": "New Jersey Alternative Financial Aid Application",
   "sponsor": "NJ Higher Education Student Assistance Authority",
-  "url": "https://www.hesaa.org/Pages/financialaidhub.aspx",
+  "url": "https://www.hesaa.org/pages/njalternativeapplication.aspx",
   "noFAFSA": true,
   "steps": [
    "Open the state's website and find this application.",
