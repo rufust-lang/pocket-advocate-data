@@ -6,7 +6,7 @@ on:
     - cron: "17 14 * * 1"   # Mondays, early morning Pacific time
   workflow_dispatch:
   push:
-    paths: ["link-check/**", "scholarships.txt", "state_rules.txt", ".github/workflows/check-links.yml"]
+    paths: ["link-check/**", "student_links.json", "scholarships.txt", "state_rules.txt", ".github/workflows/check-links.yml"]
 permissions:
   contents: read
 jobs:
@@ -20,7 +20,7 @@ jobs:
       - name: Check every link
         run: |
           set +e
-          python3 -I link-check/check_links.py link-check/student-links.txt scholarships.txt state_rules.txt --out report.txt
+          python3 -I link-check/check_links.py link-check/student-links.txt student_links.json scholarships.txt state_rules.txt --out report.txt
           code=$?
           { echo '```'; cat report.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
           # Only the weekly run and a run started by hand send a "failed" email.

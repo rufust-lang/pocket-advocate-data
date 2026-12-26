@@ -1,0 +1,3013 @@
+{
+ "made": "2026-12-26",
+ "scholarships": [
+  {
+   "id": "fafsa-2027-28",
+   "group": "national",
+   "name": "FAFSA (Free Application for Federal Student Aid) 2027-28",
+   "by": "U.S. Department of Education",
+   "url": "https://studentaid.gov/h/apply-for-aid/fafsa",
+   "states": [],
+   "kinds": [
+    1,
+    2,
+    3
+   ],
+   "opens": "2026-09-23",
+   "due": "2028-06-30",
+   "gpa": null,
+   "who": {
+    "en": "Start here. This free form opens the door to grants and other help for college and trade school. Your state may want it much sooner than this date. You may need facts from a parent.",
+    "es": "Empieza aquí. Este formulario gratis abre la puerta a becas y otra ayuda para la universidad y las escuelas de oficios. Tu estado puede pedirlo mucho antes de esta fecha. Quizás necesites datos de tu mamá o tu papá."
+   }
+  },
+  {
+   "id": "state-aid-al-2027-28",
+   "group": "state",
+   "name": "State grants and aid 2027-28 (uses the FAFSA)",
+   "by": "Alabama Commission on Higher Education",
+   "url": "https://sp.ache.edu/student-financial-aid/",
+   "states": [
+    "AL"
+   ],
+   "kinds": [
+    1,
+    2,
+    3
+   ],
+   "opens": "2026-09-23",
+   "due": null,
+   "gpa": null,
+   "who": {
+    "en": "Grants and scholarships from your state for college or trade school. You ask for it with the FAFSA. Each award can have its own last day.",
+    "es": "Ayudas y becas de tu estado para la universidad o una escuela de oficios. Lo pides con la FAFSA. Cada ayuda puede tener su propia fecha límite."
+   }
+  },
+  {
+   "id": "state-aid-ak-2027-28",
+   "group": "state",
+   "name": "State grants and aid 2027-28 (uses the FAFSA)",
+   "by": "Alaska Commission on Postsecondary Education",
+   "url": "https://acpe.alaska.gov/Funding-Solutions",
+   "states": [
+    "AK"
+   ],
+   "kinds": [
+    1,
+    2,
+    3
+   ],
+   "opens": "2026-09-23",
+   "due": null,
+   "gpa": null,
+   "who": {
+    "en": "Grants and scholarships from your state for college or trade school. You ask for it with the FAFSA. Each award can have its own last day.",
+    "es": "Ayudas y becas de tu estado para la universidad o una escuela de oficios. Lo pides con la FAFSA. Cada ayuda puede tener su propia fecha límite."
+   }
+  },
+  {
+   "id": "state-aid-az-2027-28",
+   "group": "state",
+   "name": "State grants and aid 2027-28 (uses the FAFSA)",
+   "by": "Arizona Board of Regents",
+   "url": "https://azregents.edu/arizona-promise-program/",
+   "states": [
+    "AZ"
+   ],
+   "kinds": [
+    1,
+    2,
+    3
+   ],
+   "opens": "2026-09-23",
+   "due": "2027-04-01",
+   "gpa": null,
+   "who": {
+    "en": "Grants and scholarships from your state for college or trade school. You ask for it with the FAFSA. Each award can have its own last day.",
+    "es": "Ayudas y becas de tu estado para la universidad o una escuela de oficios. Lo pides con la FAFSA. Cada ayuda puede tener su propia fecha límite."
+   }
+  },
+  {
+   "id": "state-aid-ar-2027-28",
+   "group": "state",
+   "name": "State grants and aid 2027-28 (uses the FAFSA)",
+   "by": "Arkansas Division of Higher Education",
+   "url": "https://adhe.edu/students-parents/financial-aid",
+   "states": [
+    "AR"
+   ],
+   "kinds": [
+    1,
+    2,
+    3
+   ],
+   "opens": "2026-09-23",
+   "due": "2027-03-01",
+   "gpa": null,
+   "who": {
+    "en": "Grants and scholarships from your state for college or trade school. You ask for it with the FAFSA. Each award can have its own last day.",
+    "es": "Ayudas y becas de tu estado para la universidad o una escuela de oficios. Lo pides con la FAFSA. Cada ayuda puede tener su propia fecha límite."
+   }
+  },
+  {
+   "id": "state-aid-ca-2027-28",
+   "group": "state",
+   "name": "State grants and aid 2027-28 (uses the FAFSA)",
+   "by": "California Student Aid Commission",
+   "url": "https://www.csac.ca.gov/cal-grant",
+   "states": [
+    "CA"
+   ],
+   "kinds": [
+    1,
+    2,
+    3
+   ],
+   "opens": "2026-09-23",
+   "due": "2027-03-02",
+   "gpa": null,
+   "who": {
+    "en": "Grants and scholarships from your state for college or trade school. You ask for it with the FAFSA. Each award can have its own last day.",
+    "es": "Ayudas y becas de tu estado para la universidad o una escuela de oficios. Lo pides con la FAFSA. Cada ayuda puede tener su propia fecha límite."
+   }
+  },
+  {
+   "id": "state-aid-co-2027-28",
+   "group": "state",
+   "name": "State grants and aid 2027-28 (uses the FAFSA)",
+   "by": "Colorado Department of Higher Education",
+   "url": "https://highered.colorado.gov/financial-aid-for-students",
+   "states": [
+    "CO"
+   ],
+   "kinds": [
+    1,
+    2,
+    3
+   ],
+   "opens": "2026-09-23",
+   "due": null,
+   "gpa": null,
+   "who": {
+    "en": "Grants and scholarships from your state for college or trade school. You ask for it with the FAFSA. Each award can have its own last day.",
+    "es": "Ayudas y becas de tu estado para la universidad o una escuela de oficios. Lo pides con la FAFSA. Cada ayuda puede tener su propia fecha límite."
+   }
+  },
+  {
+   "id": "state-aid-ct-2027-28",
+   "group": "state",
+   "name": "State grants and aid 2027-28 (uses the FAFSA)",
+   "by": "Connecticut Office of Higher Education",
+   "url": "https://portal.ct.gov/ohe/knowledge-base/articles/for-students/connecticut-student-aid-programs",
+   "states": [
+    "CT"
+   ],
+   "kinds": [
+    1,
+    2,
+    3
+   ],
+   "opens": "2026-09-23",
+   "due": "2027-02-15",
+   "gpa": null,
+   "who": {
+    "en": "Grants and scholarships from your state for college or trade school. You ask for it with the FAFSA. Each award can have its own last day.",
+    "es": "Ayudas y becas de tu estado para la universidad o una escuela de oficios. Lo pides con la FAFSA. Cada ayuda puede tener su propia fecha límite."
+   }
+  },
+  {
+   "id": "state-aid-de-2027-28",
+   "group": "state",
+   "name": "State grants and aid 2027-28 (uses the FAFSA)",
+   "by": "Delaware Department of Education",
+   "url": "https://education.delaware.gov/families/college-career-life/college-scholarship-financial-aid/",
+   "states": [
+    "DE"
+   ],
+   "kinds": [
+    1,
+    2,
+    3
+   ],
+   "opens": "2026-09-23",
+   "due": "2027-05-15",
+   "gpa": null,
+   "who": {
+    "en": "Grants and scholarships from your state for college or trade school. You ask for it with the FAFSA. Each award can have its own last day.",
+    "es": "Ayudas y becas de tu estado para la universidad o una escuela de oficios. Lo pides con la FAFSA. Cada ayuda puede tener su propia fecha límite."
+   }
+  },
+  {
+   "id": "state-aid-dc-2027-28",
+   "group": "state",
+   "name": "State grants and aid 2027-28 (uses the FAFSA)",
+   "by": "D.C. Office of the State Superintendent of Education",
+   "url": "https://osse.dc.gov/page/scholarships-and-grants-students",
+   "states": [
+    "DC"
+   ],
+   "kinds": [
+    1,
+    2,
+    3
+   ],
+   "opens": "2026-09-23",
+   "due": "2027-06-25",
+   "gpa": null,
+   "who": {
+    "en": "Grants and scholarships for students who live in D.C. Each one can have its own form and its own last day.",
+    "es": "Ayudas y becas para estudiantes que viven en D.C. Cada una puede tener su propio formulario y su propia fecha límite."
+   }
+  },
+  {
+   "id": "state-aid-fl-2027-28",
+   "group": "state",
+   "name": "State grants and aid 2027-28 (uses the FAFSA)",
+   "by": "Florida Office of Student Financial Assistance",
+   "url": "https://www.floridastudentfinancialaidsg.org/",
+   "states": [
+    "FL"
+   ],
+   "kinds": [
+    1,
+    2,
+    3
+   ],
+   "opens": "2026-09-23",
+   "due": "2027-05-15",
+   "gpa": null,
+   "who": {
+    "en": "Grants and scholarships from your state for college or trade school. You ask for it with the FAFSA. Each award can have its own last day.",
+    "es": "Ayudas y becas de tu estado para la universidad o una escuela de oficios. Lo pides con la FAFSA. Cada ayuda puede tener su propia fecha límite."
+   }
+  },
+  {
+   "id": "state-aid-ga-2027-28",
+   "group": "state",
+   "name": "State grants and aid 2027-28 (uses the FAFSA)",
+   "by": "Georgia Student Finance Commission",
+   "url": "https://www.gafutures.org/hope-state-aid-programs/",
+   "states": [
+    "GA"
+   ],
+   "kinds": [
+    1,
+    2,
+    3
+   ],
+   "opens": "2026-09-23",
+   "due": null,
+   "gpa": null,
+   "who": {
+    "en": "Grants and scholarships from your state for college or trade school. You ask for it with the FAFSA. Each award can have its own last day.",
+    "es": "Ayudas y becas de tu estado para la universidad o una escuela de oficios. Lo pides con la FAFSA. Cada ayuda puede tener su propia fecha límite."
+   }
+  },
+  {
+   "id": "state-aid-hi-2027-28",
+   "group": "state",
+   "name": "State grants and aid 2027-28 (uses the FAFSA)",
+   "by": "University of Hawaii Community Colleges",
+   "url": "https://www.uhcc.hawaii.edu/admissions/hawaii-promise.php",
+   "states": [
+    "HI"
+   ],
+   "kinds": [
+    1,
+    2,
+    3
+   ],
+   "opens": "2026-09-23",
+   "due": null,
+   "gpa": null,
+   "who": {
+    "en": "Hawaii Promise helps pay for community college if you need help. You ask for it with the FAFSA.",
+    "es": "Hawaii Promise ayuda a pagar el colegio comunitario si necesitas ayuda. Lo pides con la FAFSA."
+   }
+  },
+  {
+   "id": "state-aid-id-2027-28",
+   "group": "state",
+   "name": "State grants and aid 2027-28 (uses the FAFSA)",
+   "by": "Idaho State Board of Education",
+   "url": "https://boardofed.idaho.gov/education-programs/state-aid-tuition-exchange/",
+   "states": [
+    "ID"
+   ],
+   "kinds": [
+    1,
+    2,
+    3
+   ],
+   "opens": "2026-09-23",
+   "due": "2027-03-01",
+   "gpa": null,
+   "who": {
+    "en": "Grants and scholarships from your state for college or trade school. You ask for it with the FAFSA. Each award can have its own last day.",
+    "es": "Ayudas y becas de tu estado para la universidad o una escuela de oficios. Lo pides con la FAFSA. Cada ayuda puede tener su propia fecha límite."
+   }
+  },
+  {
+   "id": "state-aid-il-2027-28",
+   "group": "state",
+   "name": "State grants and aid 2027-28 (uses the FAFSA)",
+   "by": "Illinois Student Assistance Commission",
+   "url": "https://www.isac.org/paying-college",
+   "states": [
+    "IL"
+   ],
+   "kinds": [
+    1,
+    2,
+    3
+   ],
+   "opens": "2026-09-23",
+   "due": null,
+   "gpa": null,
+   "who": {
+    "en": "Grants and scholarships from your state for college or trade school. You ask for it with the FAFSA. Each award can have its own last day.",
+    "es": "Ayudas y becas de tu estado para la universidad o una escuela de oficios. Lo pides con la FAFSA. Cada ayuda puede tener su propia fecha límite."
+   }
+  },
+  {
+   "id": "state-aid-in-2027-28",
+   "group": "state",
+   "name": "State grants and aid 2027-28 (uses the FAFSA)",
+   "by": "Indiana Commission for Higher Education",
+   "url": "https://www.in.gov/che/state-financial-aid/",
+   "states": [
+    "IN"
+   ],
+   "kinds": [
+    1,
+    2,
+    3
+   ],
+   "opens": "2026-09-23",
+   "due": "2027-04-15",
+   "gpa": null,
+   "who": {
+    "en": "Grants and scholarships from your state for college or trade school. You ask for it with the FAFSA. Each award can have its own last day.",
+    "es": "Ayudas y becas de tu estado para la universidad o una escuela de oficios. Lo pides con la FAFSA. Cada ayuda puede tener su propia fecha límite."
+   }
+  },
+  {
+   "id": "state-aid-ia-2027-28",
+   "group": "state",
+   "name": "State grants and aid 2027-28 (uses the FAFSA)",
+   "by": "Iowa Department of Education",
+   "url": "https://educate.iowa.gov/higher-ed/financial-aid",
+   "states": [
+    "IA"
+   ],
+   "kinds": [
+    1,
+    2,
+    3
+   ],
+   "opens": "2026-09-23",
+   "due": "2027-07-01",
+   "gpa": null,
+   "who": {
+    "en": "Grants and scholarships from your state for college or trade school. You ask for it with the FAFSA. Each award can have its own last day.",
+    "es": "Ayudas y becas de tu estado para la universidad o una escuela de oficios. Lo pides con la FAFSA. Cada ayuda puede tener su propia fecha límite."
+   }
+  },
+  {
+   "id": "state-aid-ks-2027-28",
+   "group": "state",
+   "name": "State grants and aid 2027-28 (uses the FAFSA)",
+   "by": "Kansas Board of Regents",
+   "url": "https://kansasregents.gov/students/student_financial_aid/scholarships_and_grants",
+   "states": [
+    "KS"
+   ],
+   "kinds": [
+    1,
+    2,
+    3
+   ],
+   "opens": "2026-09-23",
+   "due": "2027-04-01",
+   "gpa": null,
+   "who": {
+    "en": "Grants and scholarships from your state for college or trade school. You ask for it with the FAFSA. Each award can have its own last day.",
+    "es": "Ayudas y becas de tu estado para la universidad o una escuela de oficios. Lo pides con la FAFSA. Cada ayuda puede tener su propia fecha límite."
+   }
+  },
+  {
+   "id": "state-aid-ky-2027-28",
+   "group": "state",
+   "name": "State grants and aid 2027-28 (uses the FAFSA)",
+   "by": "Kentucky Higher Education Assistance Authority",
+   "url": "https://www.kheaa.com/web/scholarships-grants.faces",
+   "states": [
+    "KY"
+   ],
+   "kinds": [
+    1,
+    2,
+    3
+   ],
+   "opens": "2026-09-23",
+   "due": null,
+   "gpa": null,
+   "who": {
+    "en": "Grants and scholarships from your state for college or trade school. You ask for it with the FAFSA. Each award can have its own last day.",
+    "es": "Ayudas y becas de tu estado para la universidad o una escuela de oficios. Lo pides con la FAFSA. Cada ayuda puede tener su propia fecha límite."
+   }
+  },
+  {
+   "id": "state-aid-la-2027-28",
+   "group": "state",
+   "name": "State grants and aid 2027-28 (uses the FAFSA)",
+   "by": "Louisiana Office of Student Financial Assistance",
+   "url": "https://losfa.laregents.edu/paying-for-college/scholarships-grants/",
+   "states": [
+    "LA"
+   ],
+   "kinds": [
+    1,
+    2,
+    3
+   ],
+   "opens": "2026-09-23",
+   "due": "2027-02-01",
+   "gpa": null,
+   "who": {
+    "en": "Grants and scholarships from your state for college or trade school. You ask for it with the FAFSA. Each award can have its own last day.",
+    "es": "Ayudas y becas de tu estado para la universidad o una escuela de oficios. Lo pides con la FAFSA. Cada ayuda puede tener su propia fecha límite."
+   }
+  },
+  {
+   "id": "state-aid-me-2027-28",
+   "group": "state",
+   "name": "State grants and aid 2027-28 (uses the FAFSA)",
+   "by": "Finance Authority of Maine",
+   "url": "https://www.famemaine.com/affording-education/pay-for-school/maine-grant-tuition-programs/",
+   "states": [
+    "ME"
+   ],
+   "kinds": [
+    1,
+    2,
+    3
+   ],
+   "opens": "2026-09-23",
+   "due": "2027-05-01",
+   "gpa": null,
+   "who": {
+    "en": "Grants and scholarships from your state for college or trade school. You ask for it with the FAFSA. Each award can have its own last day.",
+    "es": "Ayudas y becas de tu estado para la universidad o una escuela de oficios. Lo pides con la FAFSA. Cada ayuda puede tener su propia fecha límite."
+   }
+  },
+  {
+   "id": "state-aid-md-2027-28",
+   "group": "state",
+   "name": "State grants and aid 2027-28 (uses the FAFSA)",
+   "by": "Maryland Higher Education Commission",
+   "url": "https://mhec.maryland.gov/preparing/Pages/FinancialAid/index.aspx",
+   "states": [
+    "MD"
+   ],
+   "kinds": [
+    1,
+    2,
+    3
+   ],
+   "opens": "2026-09-23",
+   "due": "2027-03-01",
+   "gpa": null,
+   "who": {
+    "en": "Grants and scholarships from your state for college or trade school. You ask for it with the FAFSA. Each award can have its own last day.",
+    "es": "Ayudas y becas de tu estado para la universidad o una escuela de oficios. Lo pides con la FAFSA. Cada ayuda puede tener su propia fecha límite."
+   }
+  },
+  {
+   "id": "state-aid-ma-2027-28",
+   "group": "state",
+   "name": "State grants and aid 2027-28 (uses the FAFSA)",
+   "by": "Massachusetts Office of Student Financial Assistance",
+   "url": "https://www.mass.edu/osfa/home/home.asp",
+   "states": [
+    "MA"
+   ],
+   "kinds": [
+    1,
+    2,
+    3
+   ],
+   "opens": "2026-09-23",
+   "due": "2027-05-01",
+   "gpa": null,
+   "who": {
+    "en": "Grants and scholarships from your state for college or trade school. You ask for it with the FAFSA. Each award can have its own last day.",
+    "es": "Ayudas y becas de tu estado para la universidad o una escuela de oficios. Lo pides con la FAFSA. Cada ayuda puede tener su propia fecha límite."
+   }
+  },
+  {
+   "id": "state-aid-mi-2027-28",
+   "group": "state",
+   "name": "State grants and aid 2027-28 (uses the FAFSA)",
+   "by": "MI Student Aid",
+   "url": "https://www.michigan.gov/mistudentaid",
+   "states": [
+    "MI"
+   ],
+   "kinds": [
+    1,
+    2,
+    3
+   ],
+   "opens": "2026-09-23",
+   "due": "2027-07-01",
+   "gpa": null,
+   "who": {
+    "en": "Grants and scholarships from your state for college or trade school. You ask for it with the FAFSA. Each award can have its own last day.",
+    "es": "Ayudas y becas de tu estado para la universidad o una escuela de oficios. Lo pides con la FAFSA. Cada ayuda puede tener su propia fecha límite."
+   }
+  },
+  {
+   "id": "state-aid-mn-2027-28",
+   "group": "state",
+   "name": "State grants and aid 2027-28 (uses the FAFSA)",
+   "by": "Minnesota Office of Higher Education",
+   "url": "https://ohe.mn.gov/",
+   "states": [
+    "MN"
+   ],
+   "kinds": [
+    1,
+    2,
+    3
+   ],
+   "opens": "2026-09-23",
+   "due": null,
+   "gpa": null,
+   "who": {
+    "en": "Grants and scholarships from your state for college or trade school. You ask for it with the FAFSA. Each award can have its own last day.",
+    "es": "Ayudas y becas de tu estado para la universidad o una escuela de oficios. Lo pides con la FAFSA. Cada ayuda puede tener su propia fecha límite."
+   }
+  },
+  {
+   "id": "state-aid-ms-2027-28",
+   "group": "state",
+   "name": "State grants and aid 2027-28 (uses the FAFSA)",
+   "by": "Mississippi Office of State Financial Aid",
+   "url": "https://www.msfinancialaid.org/",
+   "states": [
+    "MS"
+   ],
+   "kinds": [
+    1,
+    2,
+    3
+   ],
+   "opens": "2026-09-23",
+   "due": "2027-04-30",
+   "gpa": null,
+   "who": {
+    "en": "Grants and scholarships from your state for college or trade school. You ask for it with the FAFSA. Each award can have its own last day.",
+    "es": "Ayudas y becas de tu estado para la universidad o una escuela de oficios. Lo pides con la FAFSA. Cada ayuda puede tener su propia fecha límite."
+   }
+  },
+  {
+   "id": "state-aid-mo-2027-28",
+   "group": "state",
+   "name": "State grants and aid 2027-28 (uses the FAFSA)",
+   "by": "Missouri Department of Higher Education and Workforce Development",
+   "url": "https://dhewd.mo.gov/ppc/grants-scholarships",
+   "states": [
+    "MO"
+   ],
+   "kinds": [
+    1,
+    2,
+    3
+   ],
+   "opens": "2026-09-23",
+   "due": "2027-02-01",
+   "gpa": null,
+   "who": {
+    "en": "Grants and scholarships from your state for college or trade school. You ask for it with the FAFSA. Each award can have its own last day.",
+    "es": "Ayudas y becas de tu estado para la universidad o una escuela de oficios. Lo pides con la FAFSA. Cada ayuda puede tener su propia fecha límite."
+   }
+  },
+  {
+   "id": "state-aid-mt-2027-28",
+   "group": "state",
+   "name": "State grants and aid 2027-28 (uses the FAFSA)",
+   "by": "Montana University System",
+   "url": "https://applymontana.mus.edu/paying-for-school/scholarships/index.html",
+   "states": [
+    "MT"
+   ],
+   "kinds": [
+    1,
+    2,
+    3
+   ],
+   "opens": "2026-09-23",
+   "due": null,
+   "gpa": null,
+   "who": {
+    "en": "Grants and scholarships from your state for college or trade school. You ask for it with the FAFSA. Each award can have its own last day.",
+    "es": "Ayudas y becas de tu estado para la universidad o una escuela de oficios. Lo pides con la FAFSA. Cada ayuda puede tener su propia fecha límite."
+   }
+  },
+  {
+   "id": "state-aid-ne-2027-28",
+   "group": "state",
+   "name": "State grants and aid 2027-28 (uses the FAFSA)",
+   "by": "Nebraska Coordinating Commission for Postsecondary Education",
+   "url": "https://ccpe.nebraska.gov/financial-aid",
+   "states": [
+    "NE"
+   ],
+   "kinds": [
+    1,
+    2,
+    3
+   ],
+   "opens": "2026-09-23",
+   "due": null,
+   "gpa": null,
+   "who": {
+    "en": "Grants and scholarships from your state for college or trade school. You ask for it with the FAFSA. Each award can have its own last day.",
+    "es": "Ayudas y becas de tu estado para la universidad o una escuela de oficios. Lo pides con la FAFSA. Cada ayuda puede tener su propia fecha límite."
+   }
+  },
+  {
+   "id": "state-aid-nv-2027-28",
+   "group": "state",
+   "name": "State grants and aid 2027-28 (uses the FAFSA)",
+   "by": "Nevada System of Higher Education",
+   "url": "https://nshe.nevada.edu/system-administration/departments/asa/students/financial-aid/",
+   "states": [
+    "NV"
+   ],
+   "kinds": [
+    1,
+    2,
+    3
+   ],
+   "opens": "2026-09-23",
+   "due": "2027-04-01",
+   "gpa": null,
+   "who": {
+    "en": "Grants and scholarships from your state for college or trade school. You ask for it with the FAFSA. Each award can have its own last day.",
+    "es": "Ayudas y becas de tu estado para la universidad o una escuela de oficios. Lo pides con la FAFSA. Cada ayuda puede tener su propia fecha límite."
+   }
+  },
+  {
+   "id": "state-aid-nh-2027-28",
+   "group": "state",
+   "name": "State grants and aid 2027-28 (uses the FAFSA)",
+   "by": "U.S. Department of Education",
+   "url": "https://studentaid.gov/apply-for-aid/fafsa/fafsa-deadlines",
+   "states": [
+    "NH"
+   ],
+   "kinds": [
+    1,
+    2,
+    3
+   ],
+   "opens": "2026-09-23",
+   "due": null,
+   "gpa": null,
+   "who": {
+    "en": "We did not find a state page with new college grants here. Start with the FAFSA. Then ask the college what help it gives.",
+    "es": "No encontramos una página del estado con ayudas nuevas para la universidad. Empieza con la FAFSA. Luego pregunta en la universidad qué ayuda da."
+   },
+   "byES": "Departamento de Educación de EE. UU."
+  },
+  {
+   "id": "state-aid-nj-2027-28",
+   "group": "state",
+   "name": "State grants and aid 2027-28 (uses the FAFSA)",
+   "by": "NJ Higher Education Student Assistance Authority",
+   "url": "https://www.hesaa.org/Pages/financialaidhub.aspx",
+   "states": [
+    "NJ"
+   ],
+   "kinds": [
+    1,
+    2,
+    3
+   ],
+   "opens": "2026-09-23",
+   "due": "2027-09-15",
+   "gpa": null,
+   "who": {
+    "en": "Grants and scholarships from your state for college or trade school. You ask for it with the FAFSA. Each award can have its own last day.",
+    "es": "Ayudas y becas de tu estado para la universidad o una escuela de oficios. Lo pides con la FAFSA. Cada ayuda puede tener su propia fecha límite."
+   }
+  },
+  {
+   "id": "state-aid-nm-2027-28",
+   "group": "state",
+   "name": "State grants and aid 2027-28 (uses the FAFSA)",
+   "by": "New Mexico Higher Education Department",
+   "url": "https://hed.nm.gov/financial-aid/scholarships",
+   "states": [
+    "NM"
+   ],
+   "kinds": [
+    1,
+    2,
+    3
+   ],
+   "opens": "2026-09-23",
+   "due": null,
+   "gpa": null,
+   "who": {
+    "en": "Grants and scholarships from your state for college or trade school. You ask for it with the FAFSA. Each award can have its own last day.",
+    "es": "Ayudas y becas de tu estado para la universidad o una escuela de oficios. Lo pides con la FAFSA. Cada ayuda puede tener su propia fecha límite."
+   }
+  },
+  {
+   "id": "state-aid-ny-2027-28",
+   "group": "state",
+   "name": "State grants and aid 2027-28 (uses the FAFSA)",
+   "by": "NYS Higher Education Services Corporation",
+   "url": "https://hesc.ny.gov/find-aid/nys-grants-scholarships",
+   "states": [
+    "NY"
+   ],
+   "kinds": [
+    1,
+    2,
+    3
+   ],
+   "opens": "2026-09-23",
+   "due": "2028-06-30",
+   "gpa": null,
+   "who": {
+    "en": "Grants and scholarships from your state for college or trade school. You ask for it with the FAFSA. Each award can have its own last day.",
+    "es": "Ayudas y becas de tu estado para la universidad o una escuela de oficios. Lo pides con la FAFSA. Cada ayuda puede tener su propia fecha límite."
+   }
+  },
+  {
+   "id": "state-aid-nc-2027-28",
+   "group": "state",
+   "name": "State grants and aid 2027-28 (uses the FAFSA)",
+   "by": "College Foundation of North Carolina",
+   "url": "https://www.cfnc.org/pay-for-college/",
+   "states": [
+    "NC"
+   ],
+   "kinds": [
+    1,
+    2,
+    3
+   ],
+   "opens": "2026-09-23",
+   "due": "2027-06-01",
+   "gpa": null,
+   "who": {
+    "en": "Grants and scholarships from your state for college or trade school. You ask for it with the FAFSA. Each award can have its own last day.",
+    "es": "Ayudas y becas de tu estado para la universidad o una escuela de oficios. Lo pides con la FAFSA. Cada ayuda puede tener su propia fecha límite."
+   }
+  },
+  {
+   "id": "state-aid-nd-2027-28",
+   "group": "state",
+   "name": "State grants and aid 2027-28 (uses the FAFSA)",
+   "by": "North Dakota University System",
+   "url": "https://ndus.edu/paying-for-college/state-grants-and-scholarships",
+   "states": [
+    "ND"
+   ],
+   "kinds": [
+    1,
+    2,
+    3
+   ],
+   "opens": "2026-09-23",
+   "due": null,
+   "gpa": null,
+   "who": {
+    "en": "Grants and scholarships from your state for college or trade school. You ask for it with the FAFSA. Each award can have its own last day.",
+    "es": "Ayudas y becas de tu estado para la universidad o una escuela de oficios. Lo pides con la FAFSA. Cada ayuda puede tener su propia fecha límite."
+   }
+  },
+  {
+   "id": "state-aid-oh-2027-28",
+   "group": "state",
+   "name": "State grants and aid 2027-28 (uses the FAFSA)",
+   "by": "Ohio Department of Higher Education",
+   "url": "https://highered.ohio.gov/students/pay-for-college",
+   "states": [
+    "OH"
+   ],
+   "kinds": [
+    1,
+    2,
+    3
+   ],
+   "opens": "2026-09-23",
+   "due": "2027-10-01",
+   "gpa": null,
+   "who": {
+    "en": "Grants and scholarships from your state for college or trade school. You ask for it with the FAFSA. Each award can have its own last day.",
+    "es": "Ayudas y becas de tu estado para la universidad o una escuela de oficios. Lo pides con la FAFSA. Cada ayuda puede tener su propia fecha límite."
+   }
+  },
+  {
+   "id": "state-aid-ok-2027-28",
+   "group": "state",
+   "name": "State grants and aid 2027-28 (uses the FAFSA)",
+   "by": "Oklahoma State Regents for Higher Education",
+   "url": "https://okhighered.org/high-school-students-parents/",
+   "states": [
+    "OK"
+   ],
+   "kinds": [
+    1,
+    2,
+    3
+   ],
+   "opens": "2026-09-23",
+   "due": null,
+   "gpa": null,
+   "who": {
+    "en": "Grants and scholarships from your state for college or trade school. You ask for it with the FAFSA. Each award can have its own last day.",
+    "es": "Ayudas y becas de tu estado para la universidad o una escuela de oficios. Lo pides con la FAFSA. Cada ayuda puede tener su propia fecha límite."
+   }
+  },
+  {
+   "id": "state-aid-or-2027-28",
+   "group": "state",
+   "name": "State grants and aid 2027-28 (uses the FAFSA)",
+   "by": "Oregon Office of Student Access and Completion",
+   "url": "https://oregonstudentaid.gov/",
+   "states": [
+    "OR"
+   ],
+   "kinds": [
+    1,
+    2,
+    3
+   ],
+   "opens": "2026-09-23",
+   "due": "2027-03-01",
+   "gpa": null,
+   "who": {
+    "en": "Grants and scholarships from your state for college or trade school. You ask for it with the FAFSA. Each award can have its own last day.",
+    "es": "Ayudas y becas de tu estado para la universidad o una escuela de oficios. Lo pides con la FAFSA. Cada ayuda puede tener su propia fecha límite."
+   }
+  },
+  {
+   "id": "state-aid-pa-2027-28",
+   "group": "state",
+   "name": "State grants and aid 2027-28 (uses the FAFSA)",
+   "by": "Pennsylvania Higher Education Assistance Agency",
+   "url": "https://www.pheaa.org/grants",
+   "states": [
+    "PA"
+   ],
+   "kinds": [
+    1,
+    2,
+    3
+   ],
+   "opens": "2026-09-23",
+   "due": "2027-05-01",
+   "gpa": null,
+   "who": {
+    "en": "Grants and scholarships from your state for college or trade school. You ask for it with the FAFSA. Each award can have its own last day.",
+    "es": "Ayudas y becas de tu estado para la universidad o una escuela de oficios. Lo pides con la FAFSA. Cada ayuda puede tener su propia fecha límite."
+   }
+  },
+  {
+   "id": "state-aid-ri-2027-28",
+   "group": "state",
+   "name": "State grants and aid 2027-28 (uses the FAFSA)",
+   "by": "U.S. Department of Education",
+   "url": "https://studentaid.gov/apply-for-aid/fafsa/fafsa-deadlines",
+   "states": [
+    "RI"
+   ],
+   "kinds": [
+    1,
+    2,
+    3
+   ],
+   "opens": "2026-09-23",
+   "due": null,
+   "gpa": null,
+   "who": {
+    "en": "We did not find a state page with new college grants here. Start with the FAFSA. Then ask the college what help it gives.",
+    "es": "No encontramos una página del estado con ayudas nuevas para la universidad. Empieza con la FAFSA. Luego pregunta en la universidad qué ayuda da."
+   },
+   "byES": "Departamento de Educación de EE. UU."
+  },
+  {
+   "id": "state-aid-sc-2027-28",
+   "group": "state",
+   "name": "State grants and aid 2027-28 (uses the FAFSA)",
+   "by": "South Carolina Commission on Higher Education",
+   "url": "https://che.sc.gov/students-families-and-military/scholarships-and-grants-sc-residents",
+   "states": [
+    "SC"
+   ],
+   "kinds": [
+    1,
+    2,
+    3
+   ],
+   "opens": "2026-09-23",
+   "due": null,
+   "gpa": null,
+   "who": {
+    "en": "Grants and scholarships from your state for college or trade school. You ask for it with the FAFSA. Each award can have its own last day.",
+    "es": "Ayudas y becas de tu estado para la universidad o una escuela de oficios. Lo pides con la FAFSA. Cada ayuda puede tener su propia fecha límite."
+   }
+  },
+  {
+   "id": "state-aid-sd-2027-28",
+   "group": "state",
+   "name": "State grants and aid 2027-28 (uses the FAFSA)",
+   "by": "South Dakota Board of Regents",
+   "url": "https://sdbor.edu/cost-aid/",
+   "states": [
+    "SD"
+   ],
+   "kinds": [
+    1,
+    2,
+    3
+   ],
+   "opens": "2026-09-23",
+   "due": null,
+   "gpa": null,
+   "who": {
+    "en": "Grants and scholarships from your state for college or trade school. You ask for it with the FAFSA. Each award can have its own last day.",
+    "es": "Ayudas y becas de tu estado para la universidad o una escuela de oficios. Lo pides con la FAFSA. Cada ayuda puede tener su propia fecha límite."
+   }
+  },
+  {
+   "id": "state-aid-tn-2027-28",
+   "group": "state",
+   "name": "State grants and aid 2027-28 (uses the FAFSA)",
+   "by": "College for TN, from the State of Tennessee",
+   "url": "https://www.collegefortn.org/tennessee-financial-aid/",
+   "states": [
+    "TN"
+   ],
+   "kinds": [
+    1,
+    2,
+    3
+   ],
+   "opens": "2026-09-23",
+   "due": null,
+   "gpa": null,
+   "who": {
+    "en": "Grants and scholarships from your state for college or trade school. You ask for it with the FAFSA. Each award can have its own last day.",
+    "es": "Ayudas y becas de tu estado para la universidad o una escuela de oficios. Lo pides con la FAFSA. Cada ayuda puede tener su propia fecha límite."
+   }
+  },
+  {
+   "id": "state-aid-tx-2027-28",
+   "group": "state",
+   "name": "State grants and aid 2027-28 (uses the FAFSA)",
+   "by": "Texas Higher Education Coordinating Board",
+   "url": "https://www.highered.texas.gov/students-families/",
+   "states": [
+    "TX"
+   ],
+   "kinds": [
+    1,
+    2,
+    3
+   ],
+   "opens": "2026-09-23",
+   "due": "2027-01-15",
+   "gpa": null,
+   "who": {
+    "en": "Grants and scholarships from your state for college or trade school. You ask for it with the FAFSA. Each award can have its own last day.",
+    "es": "Ayudas y becas de tu estado para la universidad o una escuela de oficios. Lo pides con la FAFSA. Cada ayuda puede tener su propia fecha límite."
+   }
+  },
+  {
+   "id": "state-aid-ut-2027-28",
+   "group": "state",
+   "name": "State grants and aid 2027-28 (uses the FAFSA)",
+   "by": "Utah System of Higher Education",
+   "url": "https://ushe.edu/state-scholarships-aid/",
+   "states": [
+    "UT"
+   ],
+   "kinds": [
+    1,
+    2,
+    3
+   ],
+   "opens": "2026-09-23",
+   "due": null,
+   "gpa": null,
+   "who": {
+    "en": "Grants and scholarships from your state for college or trade school. You ask for it with the FAFSA. Each award can have its own last day.",
+    "es": "Ayudas y becas de tu estado para la universidad o una escuela de oficios. Lo pides con la FAFSA. Cada ayuda puede tener su propia fecha límite."
+   }
+  },
+  {
+   "id": "state-aid-vt-2027-28",
+   "group": "state",
+   "name": "State grants and aid 2027-28 (uses the FAFSA)",
+   "by": "Vermont Student Assistance Corporation",
+   "url": "https://www.vsac.org/pay/student-aid-options/grants",
+   "states": [
+    "VT"
+   ],
+   "kinds": [
+    1,
+    2,
+    3
+   ],
+   "opens": "2026-09-23",
+   "due": null,
+   "gpa": null,
+   "who": {
+    "en": "Grants and scholarships from your state for college or trade school. You ask for it with the FAFSA. Each award can have its own last day.",
+    "es": "Ayudas y becas de tu estado para la universidad o una escuela de oficios. Lo pides con la FAFSA. Cada ayuda puede tener su propia fecha límite."
+   }
+  },
+  {
+   "id": "state-aid-va-2027-28",
+   "group": "state",
+   "name": "State grants and aid 2027-28 (uses the FAFSA)",
+   "by": "State Council of Higher Education for Virginia",
+   "url": "https://www.schev.edu/financial-aid/financial-aid/undergraduate-and-graduate-financial-aid-programs",
+   "states": [
+    "VA"
+   ],
+   "kinds": [
+    1,
+    2,
+    3
+   ],
+   "opens": "2026-09-23",
+   "due": null,
+   "gpa": null,
+   "who": {
+    "en": "Grants and scholarships from your state for college or trade school. You ask for it with the FAFSA. Each award can have its own last day.",
+    "es": "Ayudas y becas de tu estado para la universidad o una escuela de oficios. Lo pides con la FAFSA. Cada ayuda puede tener su propia fecha límite."
+   }
+  },
+  {
+   "id": "state-aid-wa-2027-28",
+   "group": "state",
+   "name": "State grants and aid 2027-28 (uses the FAFSA)",
+   "by": "Washington Student Achievement Council",
+   "url": "https://wsac.wa.gov/financial-aid",
+   "states": [
+    "WA"
+   ],
+   "kinds": [
+    1,
+    2,
+    3
+   ],
+   "opens": "2026-09-23",
+   "due": null,
+   "gpa": null,
+   "who": {
+    "en": "Grants and scholarships from your state for college or trade school. You ask for it with the FAFSA. Each award can have its own last day.",
+    "es": "Ayudas y becas de tu estado para la universidad o una escuela de oficios. Lo pides con la FAFSA. Cada ayuda puede tener su propia fecha límite."
+   }
+  },
+  {
+   "id": "state-aid-wv-2027-28",
+   "group": "state",
+   "name": "State grants and aid 2027-28 (uses the FAFSA)",
+   "by": "College for West Virginia",
+   "url": "https://www.cfwv.com/financial-aid/",
+   "states": [
+    "WV"
+   ],
+   "kinds": [
+    1,
+    2,
+    3
+   ],
+   "opens": "2026-09-23",
+   "due": "2027-03-01",
+   "gpa": null,
+   "who": {
+    "en": "Grants and scholarships from your state for college or trade school. You ask for it with the FAFSA. Each award can have its own last day.",
+    "es": "Ayudas y becas de tu estado para la universidad o una escuela de oficios. Lo pides con la FAFSA. Cada ayuda puede tener su propia fecha límite."
+   }
+  },
+  {
+   "id": "state-aid-wi-2027-28",
+   "group": "state",
+   "name": "State grants and aid 2027-28 (uses the FAFSA)",
+   "by": "Wisconsin Higher Educational Aids Board",
+   "url": "https://heab.state.wi.us/programs.html",
+   "states": [
+    "WI"
+   ],
+   "kinds": [
+    1,
+    2,
+    3
+   ],
+   "opens": "2026-09-23",
+   "due": null,
+   "gpa": null,
+   "who": {
+    "en": "Grants and scholarships from your state for college or trade school. You ask for it with the FAFSA. Each award can have its own last day.",
+    "es": "Ayudas y becas de tu estado para la universidad o una escuela de oficios. Lo pides con la FAFSA. Cada ayuda puede tener su propia fecha límite."
+   }
+  },
+  {
+   "id": "state-aid-wy-2027-28",
+   "group": "state",
+   "name": "State grants and aid 2027-28 (uses the FAFSA)",
+   "by": "Wyoming Community College Commission",
+   "url": "https://communitycolleges.wy.edu/wyoming-hathaway-scholarship-program",
+   "states": [
+    "WY"
+   ],
+   "kinds": [
+    1,
+    2,
+    3
+   ],
+   "opens": "2026-09-23",
+   "due": null,
+   "gpa": null,
+   "who": {
+    "en": "Grants and scholarships from your state for college or trade school. You ask for it with the FAFSA. Each award can have its own last day.",
+    "es": "Ayudas y becas de tu estado para la universidad o una escuela de oficios. Lo pides con la FAFSA. Cada ayuda puede tener su propia fecha límite."
+   }
+  },
+  {
+   "id": "state-aid-as-2027-28",
+   "group": "state",
+   "name": "State grants and aid 2027-28 (uses the FAFSA)",
+   "by": "American Samoa Community College",
+   "url": "https://financialaid.amsamoa.edu/",
+   "states": [
+    "AS"
+   ],
+   "kinds": [
+    1,
+    2,
+    3
+   ],
+   "opens": "2026-09-23",
+   "due": null,
+   "gpa": null,
+   "who": {
+    "en": "The college’s aid office can help you ask for grants. Start with the FAFSA.",
+    "es": "La oficina de ayuda del colegio puede ayudarte a pedir ayudas. Empieza con la FAFSA."
+   }
+  },
+  {
+   "id": "state-aid-gu-2027-28",
+   "group": "state",
+   "name": "State grants and aid 2027-28 (uses the FAFSA)",
+   "by": "University of Guam",
+   "url": "https://www.uog.edu/financial-aid/local-financial-aid-sfap",
+   "states": [
+    "GU"
+   ],
+   "kinds": [
+    1,
+    2,
+    3
+   ],
+   "opens": "2026-09-23",
+   "due": null,
+   "gpa": null,
+   "who": {
+    "en": "Help from Guam to pay for college. You need the FAFSA and one more form. With some awards, you work on Guam after school or you pay the money back.",
+    "es": "Ayuda de Guam para pagar la universidad. Necesitas la FAFSA y otro formulario. Con algunas ayudas, trabajas en Guam después de estudiar o devuelves el dinero."
+   }
+  },
+  {
+   "id": "state-aid-pr-2027-28",
+   "group": "state",
+   "name": "State grants and aid 2027-28 (uses the FAFSA)",
+   "by": "Departamento de Estado de Puerto Rico",
+   "url": "https://www.estado.pr.gov/instituciones-educativas",
+   "states": [
+    "PR"
+   ],
+   "kinds": [
+    1,
+    2,
+    3
+   ],
+   "opens": "2026-09-23",
+   "due": null,
+   "gpa": null,
+   "who": {
+    "en": "This office runs the state scholarships in Puerto Rico. Ask the college how to get one. The page is in Spanish.",
+    "es": "Esta oficina maneja las becas estatales en Puerto Rico. Pregunta en la universidad cómo pedir una. La página está en español."
+   }
+  },
+  {
+   "id": "state-aid-vi-2027-28",
+   "group": "state",
+   "name": "State grants and aid 2027-28 (uses the FAFSA)",
+   "by": "Virgin Islands Board of Education",
+   "url": "https://myviboe.com/financial-aid/",
+   "states": [
+    "VI"
+   ],
+   "kinds": [
+    1,
+    2,
+    3
+   ],
+   "opens": "2026-09-23",
+   "due": null,
+   "gpa": null,
+   "who": {
+    "en": "Grants, scholarships, and loans from the Virgin Islands. You must pay a loan back, so ask which kind it is.",
+    "es": "Ayudas, becas y préstamos de las Islas Vírgenes. Un préstamo se devuelve, así que pregunta de qué tipo es."
+   }
+  },
+  {
+   "id": "state-aid-mp-2027-28",
+   "group": "state",
+   "name": "State grants and aid 2027-28 (uses the FAFSA)",
+   "by": "CNMI Scholarship and Financial Assistance Office",
+   "url": "https://www.cnmischolarship.net/",
+   "states": [
+    "MP"
+   ],
+   "kinds": [
+    1,
+    2,
+    3
+   ],
+   "opens": "2026-09-23",
+   "due": null,
+   "gpa": null,
+   "who": {
+    "en": "Help from the islands to pay for college. It has its own rules and its own last day.",
+    "es": "Ayuda de las islas para pagar la universidad. Tiene sus propias reglas y su propia fecha límite."
+   }
+  },
+  {
+   "id": "state-alt-ca-2027-28",
+   "group": "ownForm",
+   "name": "California Dream Act Application (CADAA)",
+   "by": "California Student Aid Commission",
+   "url": "https://www.csac.ca.gov/cadaa-and-eligibility",
+   "states": [
+    "CA"
+   ],
+   "kinds": [
+    1,
+    2,
+    3
+   ],
+   "opens": null,
+   "due": "2027-03-02",
+   "gpa": null,
+   "who": {
+    "en": "For students who can’t use the FAFSA, such as undocumented students. Your state sets the rules.",
+    "es": "Para estudiantes que no pueden usar la FAFSA, como los estudiantes indocumentados. Tu estado pone las reglas."
+   }
+  },
+  {
+   "id": "state-alt-co-2027-28",
+   "group": "ownForm",
+   "name": "Colorado Application for State Financial Aid (CASFA)",
+   "by": "Colorado Department of Higher Education",
+   "url": "https://highered.colorado.gov/colorado-application-for-state-financial-aid",
+   "states": [
+    "CO"
+   ],
+   "kinds": [
+    1,
+    2,
+    3
+   ],
+   "opens": null,
+   "due": null,
+   "gpa": null,
+   "who": {
+    "en": "For students who can’t use the FAFSA, such as undocumented students. Your state sets the rules.",
+    "es": "Para estudiantes que no pueden usar la FAFSA, como los estudiantes indocumentados. Tu estado pone las reglas."
+   }
+  },
+  {
+   "id": "state-alt-il-2027-28",
+   "group": "ownForm",
+   "name": "Alternative Application for Illinois Financial Aid",
+   "by": "Illinois Student Assistance Commission",
+   "url": "https://www.isac.org/paying-college/apply-financial-aid/alternative-application-illinois-financial-aid",
+   "states": [
+    "IL"
+   ],
+   "kinds": [
+    1,
+    2,
+    3
+   ],
+   "opens": null,
+   "due": null,
+   "gpa": null,
+   "who": {
+    "en": "For students who can’t use the FAFSA, such as undocumented students. The state has new rules for 2027-28. A court case could change them, so read the page first.",
+    "es": "Para estudiantes que no pueden usar la FAFSA, como los estudiantes indocumentados. El estado tiene reglas nuevas para 2027-28. Un caso en la corte podría cambiarlas, así que lee la página primero."
+   }
+  },
+  {
+   "id": "state-alt-md-2027-28",
+   "group": "ownForm",
+   "name": "MHEC One-App (it was the MSFAA)",
+   "by": "Maryland Higher Education Commission",
+   "url": "https://mhec.maryland.gov/preparing/Pages/FinancialAid/index.aspx",
+   "states": [
+    "MD"
+   ],
+   "kinds": [
+    1,
+    2,
+    3
+   ],
+   "opens": null,
+   "due": null,
+   "gpa": null,
+   "who": {
+    "en": "For students who can’t use the FAFSA, such as undocumented students. Your state sets the rules.",
+    "es": "Para estudiantes que no pueden usar la FAFSA, como los estudiantes indocumentados. Tu estado pone las reglas."
+   }
+  },
+  {
+   "id": "state-alt-ma-2027-28",
+   "group": "ownForm",
+   "name": "Massachusetts Application for State Financial Aid (MASFA)",
+   "by": "Massachusetts Office of Student Financial Assistance",
+   "url": "https://www.mass.gov/info-details/massachusetts-application-for-state-financial-aid-masfa",
+   "states": [
+    "MA"
+   ],
+   "kinds": [
+    1,
+    2,
+    3
+   ],
+   "opens": null,
+   "due": null,
+   "gpa": null,
+   "who": {
+    "en": "For students who can’t use the FAFSA, such as undocumented students. Your state sets the rules.",
+    "es": "Para estudiantes que no pueden usar la FAFSA, como los estudiantes indocumentados. Tu estado pone las reglas."
+   }
+  },
+  {
+   "id": "state-alt-mn-2027-28",
+   "group": "ownForm",
+   "name": "Minnesota Alternative State Financial Aid Application",
+   "by": "Minnesota Office of Higher Education",
+   "url": "https://ohe.mn.gov/alternative-state-aid-application",
+   "states": [
+    "MN"
+   ],
+   "kinds": [
+    1,
+    2,
+    3
+   ],
+   "opens": null,
+   "due": null,
+   "gpa": null,
+   "who": {
+    "en": "For students who can’t use the FAFSA, such as undocumented students. Your state sets the rules.",
+    "es": "Para estudiantes que no pueden usar la FAFSA, como los estudiantes indocumentados. Tu estado pone las reglas."
+   }
+  },
+  {
+   "id": "state-alt-nj-2027-28",
+   "group": "ownForm",
+   "name": "New Jersey Alternative Financial Aid Application",
+   "by": "NJ Higher Education Student Assistance Authority",
+   "url": "https://www.hesaa.org/pages/njalternativeapplication.aspx",
+   "states": [
+    "NJ"
+   ],
+   "kinds": [
+    1,
+    2,
+    3
+   ],
+   "opens": null,
+   "due": null,
+   "gpa": null,
+   "who": {
+    "en": "For students who can’t use the FAFSA, such as undocumented students. Your state sets the rules.",
+    "es": "Para estudiantes que no pueden usar la FAFSA, como los estudiantes indocumentados. Tu estado pone las reglas."
+   }
+  },
+  {
+   "id": "state-alt-nm-2027-28",
+   "group": "ownForm",
+   "name": "New Mexico FAFSA Alternative Application (NMFAA)",
+   "by": "New Mexico Higher Education Department",
+   "url": "https://hed.nm.gov/financial-aid",
+   "states": [
+    "NM"
+   ],
+   "kinds": [
+    1,
+    2,
+    3
+   ],
+   "opens": null,
+   "due": null,
+   "gpa": null,
+   "who": {
+    "en": "For students who can’t use the FAFSA, such as undocumented students. Your state sets the rules.",
+    "es": "Para estudiantes que no pueden usar la FAFSA, como los estudiantes indocumentados. Tu estado pone las reglas."
+   }
+  },
+  {
+   "id": "state-alt-ny-2027-28",
+   "group": "ownForm",
+   "name": "New York State DREAM Act Application",
+   "by": "NYS Higher Education Services Corporation",
+   "url": "https://hesc.ny.gov/applying-aid/nys-dream-act",
+   "states": [
+    "NY"
+   ],
+   "kinds": [
+    1,
+    2,
+    3
+   ],
+   "opens": null,
+   "due": null,
+   "gpa": null,
+   "who": {
+    "en": "For students who can’t use the FAFSA, such as undocumented students. Your state sets the rules.",
+    "es": "Para estudiantes que no pueden usar la FAFSA, como los estudiantes indocumentados. Tu estado pone las reglas."
+   }
+  },
+  {
+   "id": "state-alt-or-2027-28",
+   "group": "ownForm",
+   "name": "Oregon Student Aid Application (ORSAA)",
+   "by": "Oregon Office of Student Access and Completion",
+   "url": "https://oregonstudentaid.gov/daca-undocumented-students/",
+   "states": [
+    "OR"
+   ],
+   "kinds": [
+    1,
+    2,
+    3
+   ],
+   "opens": null,
+   "due": null,
+   "gpa": null,
+   "who": {
+    "en": "For students who can’t use the FAFSA, such as undocumented students. Your state sets the rules.",
+    "es": "Para estudiantes que no pueden usar la FAFSA, como los estudiantes indocumentados. Tu estado pone las reglas."
+   }
+  },
+  {
+   "id": "state-alt-wa-2027-28",
+   "group": "ownForm",
+   "name": "Washington Application for State Financial Aid (WASFA)",
+   "by": "Washington Student Achievement Council",
+   "url": "https://wsac.wa.gov/immigrants",
+   "states": [
+    "WA"
+   ],
+   "kinds": [
+    1,
+    2,
+    3
+   ],
+   "opens": null,
+   "due": null,
+   "gpa": null,
+   "who": {
+    "en": "For students who can’t use the FAFSA, such as undocumented students. Your state sets the rules.",
+    "es": "Para estudiantes que no pueden usar la FAFSA, como los estudiantes indocumentados. Tu estado pone las reglas."
+   }
+  },
+  {
+   "id": "state-alt-va-2027-28",
+   "group": "ownForm",
+   "name": "Virginia Alternative State Aid Application",
+   "by": "State Council of Higher Education for Virginia",
+   "url": "https://www.levelupvirginia.org/finance/financial-aid/vasa-application",
+   "states": [
+    "VA"
+   ],
+   "kinds": [
+    1,
+    2,
+    3
+   ],
+   "opens": null,
+   "due": null,
+   "gpa": null,
+   "who": {
+    "en": "For students who can’t use the FAFSA, such as undocumented students. Your state sets the rules.",
+    "es": "Para estudiantes que no pueden usar la FAFSA, como los estudiantes indocumentados. Tu estado pone las reglas."
+   }
+  },
+  {
+   "id": "thedreamus-national-2027-28",
+   "group": "national",
+   "name": "TheDream.US National Scholarship 2027-28",
+   "by": "TheDream.US",
+   "url": "https://www.thedream.us/scholarships/national-scholarship/",
+   "states": [],
+   "kinds": [
+    2,
+    3
+   ],
+   "opens": "2026-11-01",
+   "due": "2027-02-28",
+   "gpa": 2.5,
+   "who": {
+    "en": "For undocumented students, with or without DACA or TPS. You came to the U.S. before Nov. 1, 2021, and before you were 16. You need a lot of help to pay for school. DACA lets some people who came here as kids stay and work for a time. TPS lets some people stay when it is not safe to go home.",
+    "es": "Para estudiantes indocumentados, con o sin DACA o TPS. Llegaste a EE. UU. antes del 1 de noviembre de 2021 y antes de cumplir 16 años. Necesitas mucha ayuda para pagar la escuela. DACA permite que algunas personas que llegaron de niños se queden y trabajen por un tiempo. El TPS permite que algunas personas se queden cuando no es seguro volver a su país."
+   },
+   "limit": {
+    "states": [
+     "AS",
+     "GU",
+     "MP",
+     "PR",
+     "VI"
+    ],
+    "text": {
+     "en": "None of its colleges are where you live. Ask if you can go to one online.",
+     "es": "Ninguna de sus universidades está donde vives. Pregunta si puedes estudiar en una en línea."
+    }
+   }
+  },
+  {
+   "id": "thedreamus-opportunity-2027-28",
+   "group": "local",
+   "name": "TheDream.US Opportunity Scholarship 2027-28",
+   "by": "TheDream.US",
+   "url": "https://www.thedream.us/scholarships/opportunity-scholarship/",
+   "states": [
+    "AL",
+    "AR",
+    "IN",
+    "IA",
+    "LA",
+    "ME",
+    "MS",
+    "MO",
+    "NH",
+    "NC",
+    "OH",
+    "SC",
+    "WV",
+    "WI"
+   ],
+   "kinds": [
+    3
+   ],
+   "opens": "2026-11-01",
+   "due": "2027-01-31",
+   "gpa": 2.5,
+   "who": {
+    "en": "For undocumented students in 14 states that do not help them pay for college. It pays for a four-year college in a new state. You came to the U.S. before Nov. 1, 2021, and before you were 16.",
+    "es": "Para estudiantes indocumentados de 14 estados que no les ayudan a pagar la universidad. Paga una universidad de cuatro años en otro estado. Llegaste a EE. UU. antes del 1 de noviembre de 2021 y antes de cumplir 16 años."
+   }
+  },
+  {
+   "id": "apia-scholars-2027-28",
+   "group": "national",
+   "name": "APIA Scholarship 2027-28",
+   "by": "APIA Scholars",
+   "url": "https://apiascholars.org/scholarships",
+   "states": [],
+   "kinds": [
+    2,
+    3
+   ],
+   "opens": "2026-11-15",
+   "due": "2027-01-15",
+   "gpa": null,
+   "who": {
+    "en": "For Asian American and Pacific Islander students. One form covers many awards. You write one essay. You do not need a letter from a teacher.",
+    "es": "Para estudiantes asiático-americanos y de las islas del Pacífico. Un formulario sirve para muchas becas. Escribes un ensayo. No necesitas una carta de un maestro."
+   }
+  },
+  {
+   "id": "hsf-scholar-2027-28",
+   "group": "national",
+   "name": "HSF Scholar Program 2027-28",
+   "by": "Hispanic Scholarship Fund",
+   "url": "https://www.hsf.net/scholarship",
+   "states": [],
+   "kinds": [
+    3
+   ],
+   "opens": null,
+   "due": null,
+   "gpa": null,
+   "who": {
+    "en": "For students of Hispanic heritage who will go to a four-year college full time. You must be a U.S. citizen, have a green card, or have DACA. DACA lets some people who came here as kids stay and work for a time. Awards are $500 to $5,000.",
+    "es": "Para estudiantes de herencia hispana que irán a una universidad de cuatro años a tiempo completo. Debes ser ciudadano de EE. UU., tener tarjeta verde o tener DACA. DACA permite que algunas personas que llegaron de niños se queden y trabajen por un tiempo. Las becas son de $500 a $5,000."
+   },
+   "email": true,
+   "closedUntil": "2027-01-05",
+   "limit": {
+    "states": [
+     "AS"
+    ],
+    "text": {
+     "en": "You must be a U.S. citizen, have a green card, or have DACA. Being a U.S. national is not enough.",
+     "es": "Debes ser ciudadano de EE. UU., tener tarjeta verde o tener DACA. No basta con ser nacional de EE. UU."
+    }
+   }
+  },
+  {
+   "id": "dell-scholars-2027",
+   "group": "local",
+   "name": "Dell Scholars Program 2027",
+   "by": "Michael & Susan Dell Foundation",
+   "url": "https://www.dellscholars.org/students/",
+   "states": [
+    "TX"
+   ],
+   "kinds": [
+    3
+   ],
+   "opens": "2026-10-01",
+   "due": "2027-01-12",
+   "gpa": 2.4,
+   "who": {
+    "en": "For Texas students in their last year of high school. You were in a college prep program in grades 11 and 12. You can get a Pell Grant. That is free money from the U.S. for students who need it most. You will go to a public four-year college in Texas.",
+    "es": "Para estudiantes de Texas en su último año de high school. Estuviste en un programa de preparación para la universidad en los grados 11 y 12. Puedes recibir una beca Pell. Es dinero gratis de EE. UU. para los estudiantes que más lo necesitan. Irás a una universidad pública de cuatro años en Texas."
+   }
+  },
+  {
+   "id": "san-diego-foundation-csa-2027-28",
+   "group": "local",
+   "name": "San Diego Foundation Common Scholarship Application 2027-28",
+   "by": "The San Diego Foundation",
+   "url": "https://www.sdfoundation.org/students/",
+   "states": [
+    "CA"
+   ],
+   "kinds": [
+    1,
+    2,
+    3
+   ],
+   "opens": "2026-12-15",
+   "due": null,
+   "gpa": null,
+   "who": {
+    "en": "For students who live in San Diego County. One form covers more than 150 awards for college and trade school. Letters are due Jan. 26, 2027.",
+    "es": "Para estudiantes que viven en el condado de San Diego. Un formulario sirve para más de 150 becas para la universidad y las escuelas de oficios. Las cartas se entregan antes del 26 de enero de 2027."
+   }
+  },
+  {
+   "id": "ron-brown-2027",
+   "group": "national",
+   "name": "Ron Brown Scholar Program",
+   "by": "Ron Brown Scholar Program (CAP Charitable Foundation)",
+   "url": "https://ronbrown.org/apply/faq/",
+   "states": [],
+   "kinds": [
+    3
+   ],
+   "opens": "2026-09-03",
+   "due": "2026-12-01",
+   "gpa": null,
+   "who": {
+    "en": "For Black students in their last year of high school. You need an essay and a letter from someone who knows you.",
+    "es": "Para estudiantes negros en su último año de high school. Necesitas un ensayo y una carta de alguien que te conozca."
+   },
+   "limit": {
+    "states": [
+     "AS"
+    ],
+    "text": {
+     "en": "You must be a U.S. citizen or have a green card. Being a U.S. national is not enough.",
+     "es": "Debes ser ciudadano de EE. UU. o tener tarjeta verde. No basta con ser nacional de EE. UU."
+    }
+   }
+  },
+  {
+   "id": "burger-king-scholars-2027-28",
+   "group": "national",
+   "name": "BURGER KING Scholars 2027-28",
+   "by": "Burger King Foundation (run by Scholarship America)",
+   "url": "https://scholarshipamerica.org/scholarship/burgerking/",
+   "states": [],
+   "kinds": [
+    1,
+    2,
+    3
+   ],
+   "opens": "2026-10-15",
+   "due": "2026-12-15",
+   "gpa": null,
+   "who": {
+    "en": "For students in their last year of high school. It can pay for college or trade school. You do not have to work at Burger King.",
+    "es": "Para estudiantes en su último año de high school. Puede pagar la universidad o una escuela de oficios. No tienes que trabajar en Burger King."
+   },
+   "limit": {
+    "states": [
+     "AS",
+     "MP",
+     "VI"
+    ],
+    "text": {
+     "en": "Not for students in your territory. It takes students in the states, Puerto Rico, and Guam.",
+     "es": "No es para estudiantes de tu territorio. Acepta a estudiantes de los estados, Puerto Rico y Guam."
+    }
+   }
+  },
+  {
+   "id": "jackie-robinson-2027",
+   "group": "national",
+   "name": "Jackie Robinson Foundation Scholarship",
+   "by": "Jackie Robinson Foundation",
+   "url": "https://jackierobinson.org/apply/",
+   "states": [],
+   "kinds": [
+    3
+   ],
+   "opens": "2026-09-01",
+   "due": "2027-01-14",
+   "gpa": null,
+   "who": {
+    "en": "For students who finish high school in spring 2027 and will go to a four-year college full time. You also get a mentor. Ask an adult for a letter early. It is due by 5 p.m. Eastern time.",
+    "es": "Para estudiantes que terminan high school en la primavera de 2027 e irán a una universidad de cuatro años a tiempo completo. También recibes un mentor. Pide pronto una carta a un adulto. Se entrega antes de las 5 p.m., hora del Este."
+   },
+   "limit": {
+    "states": [
+     "AS"
+    ],
+    "text": {
+     "en": "You must be a U.S. citizen. Being a U.S. national is not enough.",
+     "es": "Debes ser ciudadano de EE. UU. No basta con ser nacional de EE. UU."
+    }
+   }
+  },
+  {
+   "id": "aicf-full-circle-2027-28",
+   "group": "national",
+   "name": "American Indian College Fund: Full Circle Scholarship",
+   "by": "American Indian College Fund",
+   "url": "https://collegefund.org/students/scholarships/college-students/",
+   "states": [],
+   "kinds": [
+    1,
+    2,
+    3
+   ],
+   "opens": "2027-02-01",
+   "due": "2027-05-31",
+   "gpa": null,
+   "who": {
+    "en": "For American Indian and Alaska Native students who go to school full time. One form checks all the awards you could get. You need a GPA of 2.0 or more.",
+    "es": "Para estudiantes indígenas americanos y nativos de Alaska que estudian a tiempo completo. Un formulario revisa todas las becas que podrías recibir. Necesitas un promedio (GPA) de 2.0 o más."
+   }
+  },
+  {
+   "id": "sacramento-region-cf-2027",
+   "group": "local",
+   "name": "Sacramento Region Community Foundation Scholarships 2027",
+   "by": "Sacramento Region Community Foundation",
+   "url": "https://www.sacregcf.org/students/",
+   "states": [
+    "CA"
+   ],
+   "kinds": [
+    1,
+    2,
+    3
+   ],
+   "opens": "2027-01-04",
+   "due": "2027-03-12",
+   "gpa": null,
+   "who": {
+    "en": "For students near Sacramento. It is for Yolo, Placer, El Dorado, and Sacramento. Some towns close by count too. One site has all the awards.",
+    "es": "Para estudiantes cerca de Sacramento. Es para Yolo, Placer, El Dorado y Sacramento. También cuentan algunos lugares cercanos. Un solo sitio tiene todas las becas."
+   }
+  },
+  {
+   "id": "san-antonio-area-foundation-2027",
+   "group": "local",
+   "name": "San Antonio Area Foundation EPIC Scholars Application 2027",
+   "by": "San Antonio Area Foundation",
+   "url": "https://saafdn.org/scholarships/apply-for-a-scholarship/",
+   "states": [
+    "TX"
+   ],
+   "kinds": [
+    1,
+    2,
+    3
+   ],
+   "opens": "2026-12-01",
+   "due": "2027-02-24",
+   "gpa": null,
+   "who": {
+    "en": "For students near San Antonio. One form covers many awards. Some have other dates, so check each one.",
+    "es": "Para estudiantes cerca de San Antonio. Un formulario sirve para muchas becas. Algunas tienen otras fechas, así que revisa cada una."
+   }
+  },
+  {
+   "id": "communities-foundation-texas-2027",
+   "group": "local",
+   "name": "Communities Foundation of Texas Scholarships 2027",
+   "by": "Communities Foundation of Texas",
+   "url": "https://www.cftexas.org/apply-to-a-cft-scholarship",
+   "states": [
+    "TX"
+   ],
+   "kinds": [
+    1,
+    2,
+    3
+   ],
+   "opens": "2027-01-15",
+   "due": null,
+   "gpa": null,
+   "who": {
+    "en": "For students near Dallas. One form covers many awards. They are due from March 1 to May 15, 2027.",
+    "es": "Para estudiantes cerca de Dallas. Un formulario sirve para muchas becas. Se entregan entre el 1 de marzo y el 15 de mayo de 2027."
+   }
+  },
+  {
+   "id": "community-foundation-tampa-bay-2027",
+   "group": "local",
+   "name": "Community Foundation Tampa Bay Common Scholarship 2027",
+   "by": "Community Foundation Tampa Bay",
+   "url": "https://www.cftampabay.org/student-scholarships",
+   "states": [
+    "FL"
+   ],
+   "kinds": [
+    1,
+    2,
+    3
+   ],
+   "opens": "2026-12-01",
+   "due": "2027-02-01",
+   "gpa": null,
+   "who": {
+    "en": "For students near Tampa Bay. One form covers more than 40 awards. They can pay for college, trade school, or a job skills class.",
+    "es": "Para estudiantes cerca de Tampa Bay. Un formulario sirve para más de 40 becas. Pueden pagar la universidad, una escuela de oficios o una clase para aprender un trabajo."
+   }
+  },
+  {
+   "id": "community-foundation-greater-buffalo-2027",
+   "group": "local",
+   "name": "Community Foundation for Greater Buffalo Scholarships 2027-28",
+   "by": "Community Foundation for Greater Buffalo",
+   "url": "https://www.cfgb.org/individuals-families/scholarships/",
+   "states": [
+    "NY"
+   ],
+   "kinds": [
+    1,
+    2,
+    3
+   ],
+   "opens": null,
+   "due": null,
+   "gpa": 2.0,
+   "who": {
+    "en": "For students who live near Buffalo, New York. You need a C or better. The new dates are not out yet. Last year it was due May 1.",
+    "es": "Para estudiantes que viven cerca de Buffalo, Nueva York. Necesitas una C o mejor. Las fechas nuevas aún no salen. El año pasado se entregó el 1 de mayo."
+   }
+  },
+  {
+   "id": "rochester-area-cf-2027",
+   "group": "local",
+   "name": "Rochester Area Community Foundation Consolidated Scholarship Application 2027",
+   "by": "Rochester Area Community Foundation",
+   "url": "https://www.racf.org/scholarships/",
+   "states": [
+    "NY"
+   ],
+   "kinds": [
+    1,
+    2,
+    3
+   ],
+   "opens": "2026-12-01",
+   "due": "2027-02-28",
+   "gpa": null,
+   "who": {
+    "en": "For students who live or go to school near Rochester, New York. One form covers more than 55 awards.",
+    "es": "Para estudiantes que viven o estudian cerca de Rochester, Nueva York. Un formulario sirve para más de 55 becas."
+   }
+  },
+  {
+   "id": "community-foundation-northern-illinois-2027",
+   "group": "local",
+   "name": "Community Foundation of Northern Illinois Scholarships 2027",
+   "by": "Community Foundation of Northern Illinois",
+   "url": "https://www.cfnil.org/scholarships/",
+   "states": [
+    "IL"
+   ],
+   "kinds": [
+    1,
+    2,
+    3
+   ],
+   "opens": "2026-12-01",
+   "due": "2027-02-01",
+   "gpa": null,
+   "who": {
+    "en": "For students near Rockford, Illinois. One form covers many awards. Some are open all year.",
+    "es": "Para estudiantes cerca de Rockford, Illinois. Un formulario sirve para muchas becas. Algunas están abiertas todo el año."
+   }
+  },
+  {
+   "id": "columbus-foundation-2027",
+   "group": "local",
+   "name": "The Columbus Foundation Universal Scholarship Application 2027",
+   "by": "The Columbus Foundation",
+   "url": "https://columbusfoundation.org/scholarships",
+   "states": [
+    "OH"
+   ],
+   "kinds": [
+    1,
+    2,
+    3
+   ],
+   "opens": null,
+   "due": null,
+   "gpa": null,
+   "who": {
+    "en": "One form covers more than 100 awards. The new dates are not out yet. Last year it was due March 9.",
+    "es": "Un formulario sirve para más de 100 becas. Las fechas nuevas aún no salen. El año pasado se entregó el 9 de marzo."
+   }
+  },
+  {
+   "id": "community-foundation-greater-atlanta-2027",
+   "group": "local",
+   "name": "Community Foundation for Greater Atlanta General Scholarship 2027-28",
+   "by": "Community Foundation for Greater Atlanta",
+   "url": "https://cfgreateratlanta.org/?p=1099",
+   "states": [
+    "GA"
+   ],
+   "kinds": [
+    1,
+    2,
+    3
+   ],
+   "opens": "2026-12-14",
+   "due": "2027-03-01",
+   "gpa": null,
+   "who": {
+    "en": "For students in the Atlanta area. One form covers 12 awards. You must plan to go to college or job training full time.",
+    "es": "Para estudiantes del área de Atlanta. Un formulario sirve para 12 becas. Debes planear ir a la universidad o a un programa de trabajo a tiempo completo."
+   }
+  },
+  {
+   "id": "foundation-for-the-carolinas-2027",
+   "group": "local",
+   "name": "Foundation For The Carolinas Scholarships 2027-28",
+   "by": "Foundation For The Carolinas",
+   "url": "https://www.fftc.org/node/9566",
+   "states": [
+    "NC",
+    "SC"
+   ],
+   "kinds": [
+    1,
+    2,
+    3
+   ],
+   "opens": "2026-12-01",
+   "due": "2027-03-05",
+   "gpa": null,
+   "who": {
+    "en": "For students in North Carolina and South Carolina. Each award has its own rules, so read them first.",
+    "es": "Para estudiantes de Carolina del Norte y Carolina del Sur. Cada beca tiene sus propias reglas, así que léelas primero."
+   }
+  },
+  {
+   "id": "community-foundation-southeast-michigan-2027",
+   "group": "local",
+   "name": "Community Foundation for Southeast Michigan Scholarships 2027",
+   "by": "Community Foundation for Southeast Michigan",
+   "url": "https://cfsem.org/scholarships/scholarship-application/",
+   "states": [
+    "MI"
+   ],
+   "kinds": [
+    1,
+    2,
+    3
+   ],
+   "opens": "2026-12-01",
+   "due": "2027-02-26",
+   "gpa": null,
+   "who": {
+    "en": "For students near Detroit. One form covers all the awards. Use your own email. They do not take a high school email.",
+    "es": "Para estudiantes cerca de Detroit. Un formulario sirve para todas las becas. Usa tu propio correo. No aceptan el correo de la high school."
+   }
+  }
+ ],
+ "links": [
+  {
+   "id": "apprenticeship",
+   "title": {
+    "en": "Apprenticeship.gov",
+    "es": "Apprenticeship.gov"
+   },
+   "detail": {
+    "en": "Get paid while you learn a trade. Some take you at 16. Some want you to be 18. The U.S. Department of Labor runs it.",
+    "es": "Gana dinero mientras aprendes un oficio. Algunos te aceptan a los 16 años. Otros piden que tengas 18. Es del Departamento de Trabajo de EE. UU."
+   },
+   "url": "https://www.apprenticeship.gov/apprenticeship-job-finder"
+  },
+  {
+   "id": "bigfuture",
+   "title": {
+    "en": "BigFuture",
+    "es": "BigFuture"
+   },
+   "detail": {
+    "en": "Find colleges, jobs, and scholarships. The College Board runs it. It is the group that makes the SAT test.",
+    "es": "Encuentra universidades, trabajos y becas. Es de College Board, el grupo que hace el examen SAT."
+   },
+   "url": "https://bigfuture.collegeboard.org"
+  },
+  {
+   "id": "bigfuture-search",
+   "title": {
+    "en": "BigFuture",
+    "es": "BigFuture"
+   },
+   "detail": {
+    "en": "Search for scholarships. You do not have to sign in to look. The College Board runs it. It is the group that makes the SAT test.",
+    "es": "Busca becas. No tienes que iniciar sesión para mirar. Es de College Board, el grupo que hace el examen SAT."
+   },
+   "url": "https://bigfuture.collegeboard.org/scholarship-search"
+  },
+  {
+   "id": "books-unbanned",
+   "title": {
+    "en": "Books Unbanned",
+    "es": "Books Unbanned"
+   },
+   "detail": {
+    "en": "A free card to read books online, for ages 13 to 21. The Brooklyn library in New York runs it.",
+    "es": "Una tarjeta gratis para leer libros en línea, de los 13 a los 21 años. Es de la biblioteca de Brooklyn, en Nueva York."
+   },
+   "url": "https://www.bklynlibrary.org/books-unbanned"
+  },
+  {
+   "id": "careeronestop",
+   "title": {
+    "en": "CareerOneStop",
+    "es": "CareerOneStop"
+   },
+   "detail": {
+    "en": "Search for scholarships. It is from the U.S. Department of Labor.",
+    "es": "Busca becas. Es del Departamento de Trabajo de EE. UU."
+   },
+   "url": "https://www.careeronestop.org/Toolkit/Training/find-scholarships.aspx"
+  },
+  {
+   "id": "caregiving-youth",
+   "title": {
+    "en": "Caregiving Youth",
+    "es": "Jóvenes que cuidan"
+   },
+   "detail": {
+    "en": "For teens who take care of family. A nonprofit group runs it.",
+    "es": "Para adolescentes que cuidan a su familia. Es de un grupo sin fines de lucro."
+   },
+   "url": "https://aacy.org"
+  },
+  {
+   "id": "community-foundations",
+   "title": {
+    "en": "Community Foundation Locator",
+    "es": "Community Foundation Locator"
+   },
+   "detail": {
+    "en": "Find a group near you that may give scholarships. The Council on Foundations runs it.",
+    "es": "Busca un grupo cerca de ti que quizás dé becas. Es del Council on Foundations."
+   },
+   "url": "https://cof.org/page/community-foundation-locator"
+  },
+  {
+   "id": "complaint",
+   "title": {
+    "en": "How to send a complaint",
+    "es": "Cómo enviar una queja"
+   },
+   "detail": {
+    "en": "U.S. Department of Education's Office for Civil Rights",
+    "es": "Oficina de Derechos Civiles del Departamento de Educación de EE. UU."
+   },
+   "url": "https://www.ed.gov/laws-and-policy/civil-rights-laws/file-complaint/how-file-discrimination-complaint-ocr"
+  },
+  {
+   "id": "fafsa",
+   "title": {
+    "en": "FAFSA",
+    "es": "FAFSA"
+   },
+   "detail": {
+    "en": "The free form to ask for college grants and other help. The U.S. Department of Education runs it.",
+    "es": "El formulario gratis para pedir becas y otra ayuda para la universidad. Es del Departamento de Educación de EE. UU."
+   },
+   "url": "https://studentaid.gov/h/apply-for-aid/fafsa"
+  },
+  {
+   "id": "fafsa-dates",
+   "title": {
+    "en": "College grants from your state",
+    "es": "Ayudas de tu estado para la universidad"
+   },
+   "detail": {
+    "en": "Pick your state to see the last day to ask",
+    "es": "Elige tu estado para ver el último día para pedirlo"
+   },
+   "url": "https://studentaid.gov/apply-for-aid/fafsa/fafsa-deadlines"
+  },
+  {
+   "id": "findhelp",
+   "title": {
+    "en": "findhelp.org",
+    "es": "findhelp.org"
+   },
+   "detail": {
+    "en": "Search free help by ZIP code. A company runs it.",
+    "es": "Busca ayuda gratis por código postal. Es de una empresa."
+   },
+   "url": "https://www.findhelp.org"
+  },
+  {
+   "id": "food-AS",
+   "title": {
+    "en": "NAP",
+    "es": "NAP"
+   },
+   "detail": {
+    "en": "The Nutrition Assistance Program. It helps some people with low income pay for food. You must be over 60, be blind, or have a disability.",
+    "es": "El Programa de Asistencia Nutricional. Ayuda a algunas personas de bajos ingresos a pagar la comida. Debes tener más de 60 años, ser ciego o tener una discapacidad."
+   },
+   "url": "https://www.fna.usda.gov/nap/american-samoa-summary"
+  },
+  {
+   "id": "food-GU",
+   "title": {
+    "en": "SNAP",
+    "es": "SNAP"
+   },
+   "detail": {
+    "en": "Help from the U.S. government to pay for food",
+    "es": "Ayuda del gobierno de EE. UU. para pagar la comida"
+   },
+   "url": "https://dphss.guam.gov/services/snap"
+  },
+  {
+   "id": "food-MP",
+   "title": {
+    "en": "NAP",
+    "es": "NAP"
+   },
+   "detail": {
+    "en": "The Nutrition Assistance Program. It helps families in the islands pay for food.",
+    "es": "El Programa de Asistencia Nutricional. Ayuda a las familias de las islas a pagar la comida."
+   },
+   "url": "https://cnminap.gov.mp"
+  },
+  {
+   "id": "food-PR",
+   "title": {
+    "en": "PAN",
+    "es": "PAN"
+   },
+   "detail": {
+    "en": "The Nutrition Assistance Program. It helps families in Puerto Rico pay for food. The page is in Spanish.",
+    "es": "El Programa de Asistencia Nutricional. Ayuda a las familias de Puerto Rico a pagar la comida. La página está en español."
+   },
+   "url": "https://serviciosenlinea.adsef.pr.gov"
+  },
+  {
+   "id": "food-US",
+   "title": {
+    "en": "SNAP",
+    "es": "SNAP"
+   },
+   "detail": {
+    "en": "Help from the U.S. government to pay for food",
+    "es": "Ayuda del gobierno de EE. UU. para pagar la comida"
+   },
+   "url": "https://www.usa.gov/food-stamps"
+  },
+  {
+   "id": "food-VI",
+   "title": {
+    "en": "SNAP",
+    "es": "SNAP"
+   },
+   "detail": {
+    "en": "Help from the U.S. government to pay for food",
+    "es": "Ayuda del gobierno de EE. UU. para pagar la comida"
+   },
+   "url": "https://dhs.vi.gov/family-assistance-programs/"
+  },
+  {
+   "id": "food-banks",
+   "title": {
+    "en": "Food banks",
+    "es": "Bancos de comida"
+   },
+   "detail": {
+    "en": "Find free food near you. A nonprofit group named Feeding America runs it.",
+    "es": "Encuentra comida gratis cerca de ti. Es de Feeding America, un grupo sin fines de lucro."
+   },
+   "url": "https://www.feedingamerica.org/find-your-local-foodbank"
+  },
+  {
+   "id": "gutenberg",
+   "title": {
+    "en": "Project Gutenberg",
+    "es": "Project Gutenberg"
+   },
+   "detail": {
+    "en": "Old, well-known books, free to keep. Volunteers run it.",
+    "es": "Libros viejos y conocidos, gratis y para quedártelos. Lo manejan voluntarios."
+   },
+   "url": "https://www.gutenberg.org"
+  },
+  {
+   "id": "khan-academy",
+   "title": {
+    "en": "Khan Academy",
+    "es": "Khan Academy"
+   },
+   "detail": {
+    "en": "Free lessons in many subjects. A nonprofit group runs it.",
+    "es": "Lecciones gratis de muchas materias. Es de un grupo sin fines de lucro."
+   },
+   "url": "https://www.khanacademy.org"
+  },
+  {
+   "id": "legal-aid",
+   "title": {
+    "en": "Some places give free legal help.",
+    "es": "Algunos lugares dan ayuda legal gratis."
+   },
+   "detail": {
+    "en": "USA.gov",
+    "es": "USA.gov"
+   },
+   "url": "https://www.usa.gov/legal-aid"
+  },
+  {
+   "id": "libby",
+   "title": {
+    "en": "Libby",
+    "es": "Libby"
+   },
+   "detail": {
+    "en": "Free books to read or hear with a library card. A company named OverDrive makes this app for libraries.",
+    "es": "Libros gratis para leer u oír con tarjeta de biblioteca. Una empresa llamada OverDrive hace esta app para las bibliotecas."
+   },
+   "url": "https://libbyapp.com"
+  },
+  {
+   "id": "library-AK",
+   "title": {
+    "en": "Alaska State Library",
+    "es": "Alaska State Library"
+   },
+   "detail": {
+    "en": "The official library office where you live",
+    "es": "La oficina oficial de bibliotecas donde vives"
+   },
+   "url": "https://library.state.ak.us"
+  },
+  {
+   "id": "library-AL",
+   "title": {
+    "en": "Alabama Public Library Service",
+    "es": "Alabama Public Library Service"
+   },
+   "detail": {
+    "en": "The official library office where you live",
+    "es": "La oficina oficial de bibliotecas donde vives"
+   },
+   "url": "https://statelibrary.alabama.gov"
+  },
+  {
+   "id": "library-AR",
+   "title": {
+    "en": "Arkansas State Library",
+    "es": "Arkansas State Library"
+   },
+   "detail": {
+    "en": "The official library office where you live",
+    "es": "La oficina oficial de bibliotecas donde vives"
+   },
+   "url": "https://www.library.arkansas.gov"
+  },
+  {
+   "id": "library-AS",
+   "title": {
+    "en": "Feleti Barstow Public Library",
+    "es": "Feleti Barstow Public Library"
+   },
+   "detail": {
+    "en": "The official library office where you live",
+    "es": "La oficina oficial de bibliotecas donde vives"
+   },
+   "url": "https://www.feletibarstow.org"
+  },
+  {
+   "id": "library-AZ",
+   "title": {
+    "en": "Arizona State Library",
+    "es": "Arizona State Library"
+   },
+   "detail": {
+    "en": "The official library office where you live",
+    "es": "La oficina oficial de bibliotecas donde vives"
+   },
+   "url": "https://azlibrary.gov"
+  },
+  {
+   "id": "library-CA",
+   "title": {
+    "en": "California State Library",
+    "es": "California State Library"
+   },
+   "detail": {
+    "en": "The official library office where you live",
+    "es": "La oficina oficial de bibliotecas donde vives"
+   },
+   "url": "https://www.library.ca.gov"
+  },
+  {
+   "id": "library-CO",
+   "title": {
+    "en": "Colorado State Library",
+    "es": "Colorado State Library"
+   },
+   "detail": {
+    "en": "The official library office where you live",
+    "es": "La oficina oficial de bibliotecas donde vives"
+   },
+   "url": "https://ed.cde.state.co.us/cdelib"
+  },
+  {
+   "id": "library-CT",
+   "title": {
+    "en": "Connecticut State Library",
+    "es": "Connecticut State Library"
+   },
+   "detail": {
+    "en": "The official library office where you live",
+    "es": "La oficina oficial de bibliotecas donde vives"
+   },
+   "url": "https://portal.ct.gov/csl"
+  },
+  {
+   "id": "library-DC",
+   "title": {
+    "en": "DC Public Library",
+    "es": "DC Public Library"
+   },
+   "detail": {
+    "en": "The official library office where you live",
+    "es": "La oficina oficial de bibliotecas donde vives"
+   },
+   "url": "https://www.dclibrary.org"
+  },
+  {
+   "id": "library-DE",
+   "title": {
+    "en": "Delaware Division of Libraries",
+    "es": "Delaware Division of Libraries"
+   },
+   "detail": {
+    "en": "The official library office where you live",
+    "es": "La oficina oficial de bibliotecas donde vives"
+   },
+   "url": "https://libraries.delaware.gov"
+  },
+  {
+   "id": "library-FL",
+   "title": {
+    "en": "Florida Division of Library and Information Services",
+    "es": "Florida Division of Library and Information Services"
+   },
+   "detail": {
+    "en": "The official library office where you live",
+    "es": "La oficina oficial de bibliotecas donde vives"
+   },
+   "url": "https://dos.fl.gov/library-archives/"
+  },
+  {
+   "id": "library-GA",
+   "title": {
+    "en": "Georgia Public Library Service",
+    "es": "Georgia Public Library Service"
+   },
+   "detail": {
+    "en": "The official library office where you live",
+    "es": "La oficina oficial de bibliotecas donde vives"
+   },
+   "url": "https://georgialibraries.org"
+  },
+  {
+   "id": "library-GU",
+   "title": {
+    "en": "Guam Public Library System",
+    "es": "Guam Public Library System"
+   },
+   "detail": {
+    "en": "The official library office where you live",
+    "es": "La oficina oficial de bibliotecas donde vives"
+   },
+   "url": "https://gpls.guam.gov"
+  },
+  {
+   "id": "library-HI",
+   "title": {
+    "en": "Hawaii State Public Library System",
+    "es": "Hawaii State Public Library System"
+   },
+   "detail": {
+    "en": "The official library office where you live",
+    "es": "La oficina oficial de bibliotecas donde vives"
+   },
+   "url": "https://www.librarieshawaii.org"
+  },
+  {
+   "id": "library-IA",
+   "title": {
+    "en": "State Library of Iowa",
+    "es": "State Library of Iowa"
+   },
+   "detail": {
+    "en": "The official library office where you live",
+    "es": "La oficina oficial de bibliotecas donde vives"
+   },
+   "url": "https://statelibraryofiowa.gov"
+  },
+  {
+   "id": "library-ID",
+   "title": {
+    "en": "Idaho Commission for Libraries",
+    "es": "Idaho Commission for Libraries"
+   },
+   "detail": {
+    "en": "The official library office where you live",
+    "es": "La oficina oficial de bibliotecas donde vives"
+   },
+   "url": "https://libraries.idaho.gov"
+  },
+  {
+   "id": "library-IL",
+   "title": {
+    "en": "Illinois State Library",
+    "es": "Illinois State Library"
+   },
+   "detail": {
+    "en": "The official library office where you live",
+    "es": "La oficina oficial de bibliotecas donde vives"
+   },
+   "url": "https://www.ilsos.gov/departments/library.html"
+  },
+  {
+   "id": "library-IN",
+   "title": {
+    "en": "Indiana State Library",
+    "es": "Indiana State Library"
+   },
+   "detail": {
+    "en": "The official library office where you live",
+    "es": "La oficina oficial de bibliotecas donde vives"
+   },
+   "url": "https://www.in.gov/library/"
+  },
+  {
+   "id": "library-KS",
+   "title": {
+    "en": "State Library of Kansas",
+    "es": "State Library of Kansas"
+   },
+   "detail": {
+    "en": "The official library office where you live",
+    "es": "La oficina oficial de bibliotecas donde vives"
+   },
+   "url": "https://library.ks.gov/home"
+  },
+  {
+   "id": "library-KY",
+   "title": {
+    "en": "Kentucky Department for Libraries and Archives",
+    "es": "Kentucky Department for Libraries and Archives"
+   },
+   "detail": {
+    "en": "The official library office where you live",
+    "es": "La oficina oficial de bibliotecas donde vives"
+   },
+   "url": "https://kdla.ky.gov"
+  },
+  {
+   "id": "library-LA",
+   "title": {
+    "en": "State Library of Louisiana",
+    "es": "State Library of Louisiana"
+   },
+   "detail": {
+    "en": "The official library office where you live",
+    "es": "La oficina oficial de bibliotecas donde vives"
+   },
+   "url": "https://library.la.gov"
+  },
+  {
+   "id": "library-MA",
+   "title": {
+    "en": "Massachusetts Board of Library Commissioners",
+    "es": "Massachusetts Board of Library Commissioners"
+   },
+   "detail": {
+    "en": "The official library office where you live",
+    "es": "La oficina oficial de bibliotecas donde vives"
+   },
+   "url": "https://mblc.state.ma.us"
+  },
+  {
+   "id": "library-MD",
+   "title": {
+    "en": "Maryland State Library Agency",
+    "es": "Maryland State Library Agency"
+   },
+   "detail": {
+    "en": "The official library office where you live",
+    "es": "La oficina oficial de bibliotecas donde vives"
+   },
+   "url": "https://msla.maryland.gov"
+  },
+  {
+   "id": "library-ME",
+   "title": {
+    "en": "Maine State Library",
+    "es": "Maine State Library"
+   },
+   "detail": {
+    "en": "The official library office where you live",
+    "es": "La oficina oficial de bibliotecas donde vives"
+   },
+   "url": "https://www.maine.gov/msl/"
+  },
+  {
+   "id": "library-MI",
+   "title": {
+    "en": "Library of Michigan",
+    "es": "Library of Michigan"
+   },
+   "detail": {
+    "en": "The official library office where you live",
+    "es": "La oficina oficial de bibliotecas donde vives"
+   },
+   "url": "https://www.michigan.gov/libraryofmichigan"
+  },
+  {
+   "id": "library-MN",
+   "title": {
+    "en": "Minnesota State Library Services",
+    "es": "Minnesota State Library Services"
+   },
+   "detail": {
+    "en": "The official library office where you live",
+    "es": "La oficina oficial de bibliotecas donde vives"
+   },
+   "url": "https://education.mn.gov/MDE/dse/Lib/sls/"
+  },
+  {
+   "id": "library-MO",
+   "title": {
+    "en": "Missouri State Library",
+    "es": "Missouri State Library"
+   },
+   "detail": {
+    "en": "The official library office where you live",
+    "es": "La oficina oficial de bibliotecas donde vives"
+   },
+   "url": "https://www.sos.mo.gov/library"
+  },
+  {
+   "id": "library-MP",
+   "title": {
+    "en": "Joeten-Kiyu Public Library",
+    "es": "Joeten-Kiyu Public Library"
+   },
+   "detail": {
+    "en": "The official library office where you live",
+    "es": "La oficina oficial de bibliotecas donde vives"
+   },
+   "url": "https://www.cnmilib.org"
+  },
+  {
+   "id": "library-MS",
+   "title": {
+    "en": "Mississippi Library Commission",
+    "es": "Mississippi Library Commission"
+   },
+   "detail": {
+    "en": "The official library office where you live",
+    "es": "La oficina oficial de bibliotecas donde vives"
+   },
+   "url": "https://www.mlc.lib.ms.us"
+  },
+  {
+   "id": "library-MT",
+   "title": {
+    "en": "Montana State Library",
+    "es": "Montana State Library"
+   },
+   "detail": {
+    "en": "The official library office where you live",
+    "es": "La oficina oficial de bibliotecas donde vives"
+   },
+   "url": "https://msl.mt.gov"
+  },
+  {
+   "id": "library-NC",
+   "title": {
+    "en": "State Library of North Carolina",
+    "es": "State Library of North Carolina"
+   },
+   "detail": {
+    "en": "The official library office where you live",
+    "es": "La oficina oficial de bibliotecas donde vives"
+   },
+   "url": "https://library.nc.gov"
+  },
+  {
+   "id": "library-ND",
+   "title": {
+    "en": "North Dakota State Library",
+    "es": "North Dakota State Library"
+   },
+   "detail": {
+    "en": "The official library office where you live",
+    "es": "La oficina oficial de bibliotecas donde vives"
+   },
+   "url": "https://www.library.nd.gov"
+  },
+  {
+   "id": "library-NE",
+   "title": {
+    "en": "Nebraska Library Commission",
+    "es": "Nebraska Library Commission"
+   },
+   "detail": {
+    "en": "The official library office where you live",
+    "es": "La oficina oficial de bibliotecas donde vives"
+   },
+   "url": "https://nlc.nebraska.gov"
+  },
+  {
+   "id": "library-NH",
+   "title": {
+    "en": "New Hampshire State Library",
+    "es": "New Hampshire State Library"
+   },
+   "detail": {
+    "en": "The official library office where you live",
+    "es": "La oficina oficial de bibliotecas donde vives"
+   },
+   "url": "https://www.nhsl.dncr.nh.gov"
+  },
+  {
+   "id": "library-NJ",
+   "title": {
+    "en": "New Jersey State Library",
+    "es": "New Jersey State Library"
+   },
+   "detail": {
+    "en": "The official library office where you live",
+    "es": "La oficina oficial de bibliotecas donde vives"
+   },
+   "url": "https://www.njstatelib.org"
+  },
+  {
+   "id": "library-NM",
+   "title": {
+    "en": "New Mexico State Library",
+    "es": "New Mexico State Library"
+   },
+   "detail": {
+    "en": "The official library office where you live",
+    "es": "La oficina oficial de bibliotecas donde vives"
+   },
+   "url": "https://www.statelibrary.dca.nm.gov"
+  },
+  {
+   "id": "library-NV",
+   "title": {
+    "en": "Nevada State Library, Archives and Public Records",
+    "es": "Nevada State Library, Archives and Public Records"
+   },
+   "detail": {
+    "en": "The official library office where you live",
+    "es": "La oficina oficial de bibliotecas donde vives"
+   },
+   "url": "https://nsla.nv.gov/home"
+  },
+  {
+   "id": "library-NY",
+   "title": {
+    "en": "New York State Library",
+    "es": "New York State Library"
+   },
+   "detail": {
+    "en": "The official library office where you live",
+    "es": "La oficina oficial de bibliotecas donde vives"
+   },
+   "url": "https://nysl.nysed.gov"
+  },
+  {
+   "id": "library-OH",
+   "title": {
+    "en": "State Library of Ohio",
+    "es": "State Library of Ohio"
+   },
+   "detail": {
+    "en": "The official library office where you live",
+    "es": "La oficina oficial de bibliotecas donde vives"
+   },
+   "url": "https://library.ohio.gov"
+  },
+  {
+   "id": "library-OK",
+   "title": {
+    "en": "Oklahoma Department of Libraries",
+    "es": "Oklahoma Department of Libraries"
+   },
+   "detail": {
+    "en": "The official library office where you live",
+    "es": "La oficina oficial de bibliotecas donde vives"
+   },
+   "url": "https://oklahoma.gov/libraries.html"
+  },
+  {
+   "id": "library-OR",
+   "title": {
+    "en": "State Library of Oregon",
+    "es": "State Library of Oregon"
+   },
+   "detail": {
+    "en": "The official library office where you live",
+    "es": "La oficina oficial de bibliotecas donde vives"
+   },
+   "url": "https://www.oregon.gov/library/Pages/default.aspx"
+  },
+  {
+   "id": "library-PA",
+   "title": {
+    "en": "Pennsylvania Office of Commonwealth Libraries",
+    "es": "Pennsylvania Office of Commonwealth Libraries"
+   },
+   "detail": {
+    "en": "The official library office where you live",
+    "es": "La oficina oficial de bibliotecas donde vives"
+   },
+   "url": "https://www.pa.gov/agencies/statelibrary"
+  },
+  {
+   "id": "library-PR",
+   "title": {
+    "en": "Departamento de Educación de Puerto Rico",
+    "es": "Departamento de Educación de Puerto Rico"
+   },
+   "detail": {
+    "en": "The official library office where you live",
+    "es": "La oficina oficial de bibliotecas donde vives"
+   },
+   "url": "https://de.pr.gov"
+  },
+  {
+   "id": "library-RI",
+   "title": {
+    "en": "Rhode Island Office of Library and Information Services",
+    "es": "Rhode Island Office of Library and Information Services"
+   },
+   "detail": {
+    "en": "The official library office where you live",
+    "es": "La oficina oficial de bibliotecas donde vives"
+   },
+   "url": "https://olis.ri.gov"
+  },
+  {
+   "id": "library-SC",
+   "title": {
+    "en": "South Carolina State Library",
+    "es": "South Carolina State Library"
+   },
+   "detail": {
+    "en": "The official library office where you live",
+    "es": "La oficina oficial de bibliotecas donde vives"
+   },
+   "url": "https://www.statelibrary.sc.gov"
+  },
+  {
+   "id": "library-SD",
+   "title": {
+    "en": "South Dakota State Library",
+    "es": "South Dakota State Library"
+   },
+   "detail": {
+    "en": "The official library office where you live",
+    "es": "La oficina oficial de bibliotecas donde vives"
+   },
+   "url": "https://library.sd.gov"
+  },
+  {
+   "id": "library-TN",
+   "title": {
+    "en": "Tennessee State Library and Archives",
+    "es": "Tennessee State Library and Archives"
+   },
+   "detail": {
+    "en": "The official library office where you live",
+    "es": "La oficina oficial de bibliotecas donde vives"
+   },
+   "url": "https://sos.tn.gov/tsla"
+  },
+  {
+   "id": "library-TX",
+   "title": {
+    "en": "Texas State Library and Archives Commission",
+    "es": "Texas State Library and Archives Commission"
+   },
+   "detail": {
+    "en": "The official library office where you live",
+    "es": "La oficina oficial de bibliotecas donde vives"
+   },
+   "url": "https://www.tsl.texas.gov"
+  },
+  {
+   "id": "library-UT",
+   "title": {
+    "en": "Utah State Library",
+    "es": "Utah State Library"
+   },
+   "detail": {
+    "en": "The official library office where you live",
+    "es": "La oficina oficial de bibliotecas donde vives"
+   },
+   "url": "https://library.utah.gov"
+  },
+  {
+   "id": "library-VA",
+   "title": {
+    "en": "Library of Virginia",
+    "es": "Library of Virginia"
+   },
+   "detail": {
+    "en": "The official library office where you live",
+    "es": "La oficina oficial de bibliotecas donde vives"
+   },
+   "url": "https://www.lva.virginia.gov"
+  },
+  {
+   "id": "library-VT",
+   "title": {
+    "en": "Vermont Department of Libraries",
+    "es": "Vermont Department of Libraries"
+   },
+   "detail": {
+    "en": "The official library office where you live",
+    "es": "La oficina oficial de bibliotecas donde vives"
+   },
+   "url": "https://libraries.vermont.gov"
+  },
+  {
+   "id": "library-WA",
+   "title": {
+    "en": "Washington State Library",
+    "es": "Washington State Library"
+   },
+   "detail": {
+    "en": "The official library office where you live",
+    "es": "La oficina oficial de bibliotecas donde vives"
+   },
+   "url": "https://www.sos.wa.gov/library"
+  },
+  {
+   "id": "library-WI",
+   "title": {
+    "en": "Wisconsin Libraries",
+    "es": "Wisconsin Libraries"
+   },
+   "detail": {
+    "en": "The official library office where you live",
+    "es": "La oficina oficial de bibliotecas donde vives"
+   },
+   "url": "https://dpi.wi.gov/libraries"
+  },
+  {
+   "id": "library-WV",
+   "title": {
+    "en": "West Virginia State Library",
+    "es": "West Virginia State Library"
+   },
+   "detail": {
+    "en": "The official library office where you live",
+    "es": "La oficina oficial de bibliotecas donde vives"
+   },
+   "url": "https://statelibrary.wv.gov"
+  },
+  {
+   "id": "library-WY",
+   "title": {
+    "en": "Wyoming State Library",
+    "es": "Wyoming State Library"
+   },
+   "detail": {
+    "en": "The official library office where you live",
+    "es": "La oficina oficial de bibliotecas donde vives"
+   },
+   "url": "https://library.wyo.gov"
+  },
+  {
+   "id": "library-list",
+   "title": {
+    "en": "Find your state library",
+    "es": "Encuentra la biblioteca de tu estado"
+   },
+   "detail": {
+    "en": "A list for every state and territory. It is from a U.S. government office for libraries.",
+    "es": "Una lista de cada estado y territorio. Es de una oficina de bibliotecas del gobierno de EE. UU."
+   },
+   "url": "https://www.imls.gov/grants/grants-state/state-profiles"
+  },
+  {
+   "id": "my-next-move",
+   "title": {
+    "en": "My Next Move",
+    "es": "My Next Move"
+   },
+   "detail": {
+    "en": "See what jobs are like and what they pay. The U.S. Department of Labor runs it.",
+    "es": "Mira cómo son los trabajos y cuánto pagan. Es del Departamento de Trabajo de EE. UU."
+   },
+   "url": "https://www.mynextmove.org"
+  },
+  {
+   "id": "office-GU",
+   "title": {
+    "en": "Department of Public Health and Social Services",
+    "es": "Department of Public Health and Social Services"
+   },
+   "detail": {
+    "en": "The government office for family help in Guam",
+    "es": "La oficina del gobierno que ayuda a las familias en Guam"
+   },
+   "url": "https://dphss.guam.gov"
+  },
+  {
+   "id": "office-VI",
+   "title": {
+    "en": "Department of Human Services",
+    "es": "Department of Human Services"
+   },
+   "detail": {
+    "en": "The government office for family help in U.S. Virgin Islands",
+    "es": "La oficina del gobierno que ayuda a las familias en U.S. Virgin Islands"
+   },
+   "url": "https://dhs.vi.gov"
+  },
+  {
+   "id": "open-library",
+   "title": {
+    "en": "Open Library",
+    "es": "Open Library"
+   },
+   "detail": {
+    "en": "Borrow books online for free. The Internet Archive runs it. It is a nonprofit group.",
+    "es": "Pide libros prestados en línea, gratis. Es de Internet Archive, un grupo sin fines de lucro."
+   },
+   "url": "https://openlibrary.org",
+   "email": true
+  }
+ ]
+}
